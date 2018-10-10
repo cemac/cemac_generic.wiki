@@ -9,7 +9,7 @@
 Here the team can create pages with useful documentation or repository maintenance information
 
 # Repository Maintenance #
-1. Useful Licence information
+1. [Useful Licence information](https://github.com/cemac/cemac_generic/wiki/Licensing)
 
 # Other Documentation #
 1. Python Packages
