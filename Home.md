@@ -12,4 +12,4 @@ Here the team can create pages with useful documentation or repository maintenan
 1. [Useful Licence information](https://github.com/cemac/cemac_generic/wiki/Licensing)
 
 # Other Documentation #
-1. Python Packages
+1. [Python Packages](https://github.com/cemac/cemac_generic/wiki/Python-Packages)
