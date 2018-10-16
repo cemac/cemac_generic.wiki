@@ -2,7 +2,7 @@
 
 *in progress*
 
-# Dock string example # 
+# Docstring example # 
 
 Here's example python doc string, containing information on the project
 i.e. a link to the funder, the fact it was done by CEMAC and therefore 
