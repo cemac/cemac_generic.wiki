@@ -35,6 +35,30 @@ Attributes:
    https://github.com/cemac/mypythonmodules_repo
 """
 ```
-# Readme templates #
+
+<hr>
 
 # Packaging #
+
+## BASIC ##
+
+At the very least setting up a requirements.txt should done
+
+**Method 1 - Conda**
+
+1. Create a conda environment
+   * `conda create --name <environment-name> python=<version:2.7/3.5>`
+2. To create a requirements.txt file:
+   * `conda list -e > requirements.txt` #Save all the info about packages to your folder
+3. To export to yml file
+   * ```
+     activate <environment-name>
+     conda env export > <environment-name>.yml
+     ```
+4. The environment can then be used:
+   * `conda env create -f <environment-name>.yml`
+
+
+**Method 2 - Pipenv**
+
+James's prefered method, use pipenv which creates a pip.lock file. NB, some packages are not pip installable, most notably iris and conda install tend to be slightly faster.
