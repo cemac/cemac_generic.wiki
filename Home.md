@@ -13,3 +13,4 @@ Here the team can create pages with useful documentation or repository maintenan
 
 # Other Documentation #
 1. [Python Packages](https://github.com/cemac/cemac_generic/wiki/Python-Packages)
+2. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
