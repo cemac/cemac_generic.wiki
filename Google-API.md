@@ -15,5 +15,13 @@ This can be used for small projects and for development whereby once ready the p
  ```
 4. An example of this in use is in the UNRESP_FORECASTING repository
 5. If this is in use it would be good practice to include a notice that after 25,000 loads this won't display
+6. implement e.g gmplot.GooglePlotter(apikey='<key>')
 
 **NB DO NOT VERSION CONTROL THE API KEYS**
+
+## How to Prevent Billing ## 
+
+This isn't that simple!
+
+1. Create a cloud account as suggested above.
+2.
