@@ -7,8 +7,8 @@ This can be used for small projects and for development whereby once ready the p
 1. For each project create a google account with different email and billing card *suspected*
    *  e.g. cemachelenunresp@gmail.com will hold the API key  for UNRESP maps
 2. Set up daily quotas to match free limits e.g. 900/day for js API (plotting on map) 
-   * in API platform click APIS, details on your API and set daily limit to 900.
-   * Only one should be used per project, adjust limits accordinly 
+   * in API platform click APIS, details on your API and set a daily limit to 900.
+   * Only one should be used per project, adjust limits accordingly 
 3. Use the key in project e.g. 
  ```html
   <iframe width="600" height="450" frameborder="0" style="border:0"
