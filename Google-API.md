@@ -9,6 +9,7 @@ This can be used for small projects and for development whereby once ready the p
 2. Set up daily quotas to match free limits e.g. 900/day for js API (plotting on map) 
    * in API platform click APIS, details on your API and set a daily limit to 900.
    * Only one should be used per project, adjust limits accordingly 
+3. Secure Key by setting http refferal from desired site only
 3. Use the key in project e.g. 
  ```html
   <iframe width="600" height="450" frameborder="0" style="border:0"
