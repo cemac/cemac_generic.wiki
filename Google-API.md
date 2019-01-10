@@ -61,4 +61,13 @@ url: 'https://www.whatever.com/?query&sig=' + mykey
 ```
 6. **add config.js to `.gitignore`**
 
-7. git commit and push like normal ensureing `config.js` is not version controlled
+7. git commit and push like normal ensuring `config.js` is not version controlled
+
+<hr>
+
+## Current APIs ##
+
+Set with limits to prevent charging - using Helen's personal card. The accounts can easily be transferred as only linked to one project and the card details would need to be updated.
+
+CEMAChelenUNRESP@gmail.com - UNRESP
+CEMACLivingLabDataApp@gmail.com - Living Lab
