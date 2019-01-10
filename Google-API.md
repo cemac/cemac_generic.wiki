@@ -4,7 +4,7 @@ Google maps have a new API key (July 2018) to use maps in web pages.
 
 This can be used for small projects and for development whereby once ready the project owner would provide a key.
 
-1. For each project create a google account with different email and billing card *suspected*
+1. For each project create a [google account](https://accounts.google.com/signup/v2/webcreateaccount?service=cloudconsole&continue=https%3A%2F%2Fcloud.google.com%2Fmaps-platform%2Fpricing%2F%3Fapis%3Dmaps%26refresh%3D1&flowName=GlifWebSignIn&flowEntry=SignUp&nogm=true) with a different email. *can use the same card details* 
    *  e.g. cemachelenunresp@gmail.com will hold the API key  for UNRESP maps
 2. Set up daily quotas to match free limits e.g. 900/day for js API (plotting on map) 
    * in API platform click APIS, details on your API and set a daily limit to 900.
