@@ -31,7 +31,7 @@ Tried following this [this helpful gist](https://gist.github.com/derzorngottes/3
 
 It seems browser API Keys are unavoidable, they will display in both the source code and on GitHub. You can, however, **secure your API key**:
 
-1. Set HTTP referrer. from google cloud - API overview - Credentials - API Key name - Application restrictions. HTTP referrer set to URL of site calling API
+1. Set HTTP referrer. [from google cloud](https://console.cloud.google.com) - API overview - Credentials - API Key name - Application restrictions. HTTP referrer set to URL of site calling API
 
 <hr>
 
