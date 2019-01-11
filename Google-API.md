@@ -27,42 +27,11 @@ This can be used for small projects and for development whereby once ready the p
 
 # USING GOOGLE API KEYS IN HTML #
 
-**DO NOT VERSION CONTROL**
+Tried following this [this helpful gist](https://gist.github.com/derzorngottes/3b57edc1f996dddcab25), but no dice.
 
-The following information was taken from [this helpful gist](https://gist.github.com/derzorngottes/3b57edc1f996dddcab25)
+It seems browser API Keys are unavoidable, they will display in both the source code and on GitHub. You can, however, **secure your API key**:
 
-1. If you have already pushed commits with sensitive data, follow this guide to remove the sensitive info while 
-retaining your commits: [https://help.github.com/articles/remove-sensitive-data/](https://help.github.com/articles/remove-sensitive-data/)
-
-2. In the terminal, create a config.js file and add
-```javascript
-var config = {
-  MY_KEY : '123456',
-  SECRET_KEY : '56789',
-  KEY_2 : '101010'
-}
-```
-nothing else.
-
-3. In your HTML file, add a script link to this file BELOW your jQuery script but ABOVE your own script file links:
-```html
-<script type='text/javascript' src='config.js'></script>
-<script type='text/javascript' src='script.js'></script>
-```
-4. In your javascript/jquery file (probably script.js), declare variables that point to your API keys in the config file like so. Note that the 'config' here refers to the object called 'config', NOT to the file config.js:
-```javascript
-var mykey = config.MY_KEY;
-var secretkey = config.SECRET_KEY;
-```
-5. Be sure to replace every instance of the API keys with these new variables. E.g. if you had:
-```
-url: 'https//www.whatever.com/?query&sig=12345'
-Now you will have:
-url: 'https://www.whatever.com/?query&sig=' + mykey
-```
-6. **add config.js to `.gitignore`**
-
-7. git commit and push like normal ensuring `config.js` is not version controlled
+1. Set HTTP referrer. from google cloud - API overview - Credentials - API Key name - Application restrictions. HTTP referrer set to URL of site calling API
 
 <hr>
 
