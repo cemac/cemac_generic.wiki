@@ -53,12 +53,13 @@ At the very least setting up a requirements.txt should done
 3. To export to yml file
    * ```
      activate <environment-name>
-     conda env export > <environment-name>.yml
+     conda env export | grep -v "^prefix: " > environment.yml
      ```
+   **NB** the grep pipe removes your personal prefix from the file
 4. The environment can then be used:
-   * `conda env create -f <environment-name>.yml`
+   * `conda env create -f environment.yml`
 
 
 **Method 2 - Pipenv**
 
-James's prefered method, use pipenv which creates a pip.lock file. NB, some packages are not pip installable, most notably iris and conda install tend to be slightly faster.
+James's prefered method, use pipenv which creates a pip.lock file. NB, some packages such as iris are not pip installable, most notably iris and conda install tend to be slightly faster.
