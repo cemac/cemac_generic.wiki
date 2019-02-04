@@ -24,7 +24,7 @@ this information.
 
 Example:
     To use::
-        module load mypythonmodule
+        import mypythonmodule
         c = mypythonmodule(arg1, arg2, arg3, karg=Val)
 
 Attributes:
@@ -52,7 +52,7 @@ At the very least setting up a requirements.txt should done
    * `conda list -e > requirements.txt` #Save all the info about packages to your folder
 3. To export to yml file
    * ```
-     activate <environment-name>
+     conda activate <environment-name>
      conda env export | grep -v "^prefix: " > environment.yml
      ```
    **NB** the grep pipe removes your personal prefix from the file
