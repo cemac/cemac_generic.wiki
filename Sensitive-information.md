@@ -24,8 +24,25 @@ make install PREFIX=~/Software/LocalInstall
 ```
 
 ## Implementation:
+
+1. Initialise
+ ```bash
+ cd repo
+ git-crypt init
+ ```
+2. Create a .gitattributes file. An example is in this repository
 ```bash
-cd repo
-git-crypt init
+*.key filter=git-crypt diff=git-crypt
 ```
+3. Create keys
+ ```bash
+ gpg --gen-key
+ ```
+ * Select RSA and RSA (default), 4096 bits, doesnt expire, name and email, (o)kay
+ * I created a key for myself and a cemac key to share
+4. Add users to git crypt
+ `git-crypt add-gpg-user USER_ID`
+ 
+ 
+
 ## Summary:
