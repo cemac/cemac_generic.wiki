@@ -10,8 +10,10 @@ Here the team can create pages with useful documentation or repository maintenan
 
 # Repository Maintenance #
 1. [Useful Licence information](https://github.com/cemac/cemac_generic/wiki/Licensing)
+2. [Storing Sensitive information](https://github.com/cemac/cemac_generic/wiki/Sensitive-information)
 
 # Other Documentation #
 1. [Python Packages](https://github.com/cemac/cemac_generic/wiki/Python-Packages)
-2. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
-3. [UNIX tools](https://github.com/cemac/cemac_generic/wiki/UNIX-tools)
+2. [Pythin Environments](https://github.com/cemac/cemac_generic/wiki/Python-Environments)
+3. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
+4. [UNIX tools](https://github.com/cemac/cemac_generic/wiki/UNIX-tools)
