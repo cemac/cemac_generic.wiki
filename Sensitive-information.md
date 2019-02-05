@@ -52,11 +52,30 @@ make install PREFIX=~/Software/LocalInstall
 7. Run `git-crypt unlock` to access the file when cloning. 
 
 **NB: Only works through command line not through things like atom**
+
+<hr> 
+
+## Sharing keys:
+
+Export cemac keys
+`gpg --export-secret-key -a "CEMAC" > cemac_private.key`
+`gpg --export -a "CEMAC" > cemac_public.key`
+
+Hand over the public and private keys...
+
+`gpg --import cemac_public.key`
+`gpg --allow-secret-key-import --import cemac_private.key`
+
+delete the `cemac_private.key` once  `gpg --list-secret-keys` shows the cemac key safely in your gpg secring
  
+<hr> 
+
 ## Summary:
 
 This seems like a suitable simple solution to keys and secrets being scattered across individual files spaces.
 
 ## Alternative:
 
-Simply encrypt with a cemac public key so secret files simply read ---begin pgp message  kakjfshdkfhwrupg --end pgp message.  *Personal thoughts are that, that is less user friendly*
+1. Encrypt keys with the cemac staffs public key before sharing.
+2. Add users individually with git-crypt i.e. we all store each other's public keys and add those users - could be annoying to remember to add everyone. 
+3. Simply encrypt with a cemac public key so secret files simply read ---begin pgp message  kakjfshdkfhwrupg --end pgp message.  *Personal thoughts are that, that is less user friendly*.
