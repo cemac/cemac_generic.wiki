@@ -8,8 +8,24 @@ For many repositories, the code is open source some key information such as a pa
 
 ## Requirements:
 
-## Installation: 
+* git (standard on Leeds Centos)
+* opensssl (standard on Leeds Centos)
+
+## Installation (UNIX):
+
+See [documentation](https://github.com/AGWA/git-crypt/blob/master/INSTALL.md) for other platforms.
+
+Very simple install 
+
+```bash
+git clone  https://github.com/AGWA/git-crypt.git
+make
+make install PREFIX=~/Software/LocalInstall
+```
 
 ## Implementation:
-
+```bash
+cd repo
+git-crypt init
+```
 ## Summary:
