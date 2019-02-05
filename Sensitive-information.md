@@ -1,0 +1,15 @@
+:construction:  Test Case, in working progress :construction: 
+
+## Goal: **Develop CEMAC practice for storing sensitive information on public repositories**
+
+## Description:
+
+For many repositories, the code is open source some key information such as a password or API key is not to be made public. It would be useful to store this information securely on git, for jupyterhub_on_azure documentation, I highlight some security flaws that should be addressed in the future - not super critical information but not sensible to highlight to the world. This is a perfect case study for trying out [git-crypt](https://github.com/AGWA/git-crypt). Encrypts using GPG keys - i.e. can generate a CEMAC key shared between all CEMAC staff so we can version control and store the sensitive files on the repository. 
+
+## Requirements:
+
+## Installation: 
+
+## Implementation:
+
+## Summary:
