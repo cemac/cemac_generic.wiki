@@ -10,6 +10,7 @@ For many repositories, the code is open source some key information such as a pa
 
 * git (standard on Leeds Centos)
 * opensssl (standard on Leeds Centos)
+* gpg (standard on Leeds Centos)
 
 ## Installation (UNIX):
 
@@ -42,7 +43,20 @@ make install PREFIX=~/Software/LocalInstall
  * I created a key for myself and a cemac key to share
 4. Add users to git crypt
  `git-crypt add-gpg-user USER_ID`
- 
- 
+  e.g.
+  `git-crypt add-gpg-user cemac@leeds.ac.uk`
+5. Add and commit the file. Push to git.
+  * see [secret.key](https://github.com/cemac/cemac_generic/blob/master/secret.key)
+  * You can not view the file on git hub.
+6. Cemac staff obtain the cemac-key from cemachelen
+7. Run `git-crypt unlock` to access the file when cloning. 
 
+**NB: Only works through command line not through things like atom**
+ 
 ## Summary:
+
+This seems like a suitable simple solution to keys and secrets being scattered across individual files spaces.
+
+## Alternative:
+
+Simply encrypt with a cemac public key so secret files simply read ---begin pgp message  kakjfshdkfhwrupg --end pgp message.  *Personal thoughts are that, that is less user friendly*
