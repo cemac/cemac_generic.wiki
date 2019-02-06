@@ -11,6 +11,7 @@ Here the team can create pages with useful documentation or repository maintenan
 # Repository Maintenance #
 1. [Useful Licence information](https://github.com/cemac/cemac_generic/wiki/Licensing)
 2. [Storing Sensitive information](https://github.com/cemac/cemac_generic/wiki/Sensitive-information)
+3. [Github Dev practices](https://github.com/cemac/cemac_generic/wiki/Git-Protocols)
 
 # Other Documentation #
 1. [Python Packages](https://github.com/cemac/cemac_generic/wiki/Python-Packages)
