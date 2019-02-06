@@ -21,6 +21,8 @@ git push origin testing:master
 
 When features are complete can merge back into master.
 
+to delete branches run `git branch -D branchname`
+
 # Releases/ tags
 
 Good practice when taking over work is to tag the original version.
