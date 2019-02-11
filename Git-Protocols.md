@@ -51,6 +51,16 @@ git diff remotes/origin/some-branch my-local-branch
 git diff remotes/origin/master master
 ```
 
+# Troubleshooting
+
+1. Rewrite history:
+  Accidentally committed a large file (too large), you have to remove the mistake from the commit history and force push it. 
+  ```bash
+  git filter-branch --tree-filter 'rm -rf path/to/your/file' HEAD
+  git push -f origin master
+  ```
+
+
 # DOI 
 
 *coming soon*
