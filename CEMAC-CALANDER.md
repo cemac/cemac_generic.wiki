@@ -1,4 +1,4 @@
-# CEMAC CALANDER
+# CEMAC CALENDAR
 
 CEMAC has a shared calendar 'CEMAC diary'
 
