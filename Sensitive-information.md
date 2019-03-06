@@ -21,10 +21,19 @@ Very simple install
 ```bash
 git clone  https://github.com/AGWA/git-crypt.git
 make
-make install PREFIX=~/Software/LocalInstall
+make install PREFIX=$HOME/SW/bin
 ```
 
-## Implementation:
+**$HOME/SW/bin must be in your path to use git-crypt**
+
+## Implementation from scratch (skip if unlocking an already git-crypted file):
+
+0. Generating Keys (skip if using the cemac key)
+ ```bash
+ gpg --gen-key
+ ```
+ * Select RSA and RSA (default), 4096 bits, doesn't expire, name and email, (o)kay
+ * I created a key for myself and a cemac key to share
 
 1. Initialise
  ```bash
@@ -35,12 +44,7 @@ make install PREFIX=~/Software/LocalInstall
 ```bash
 *.key filter=git-crypt diff=git-crypt
 ```
-3. Create keys
- ```bash
- gpg --gen-key
- ```
- * Select RSA and RSA (default), 4096 bits, doesnt expire, name and email, (o)kay
- * I created a key for myself and a cemac key to share
+
 4. Add users to git crypt
  `git-crypt add-gpg-user USER_ID`
   e.g.
@@ -51,15 +55,13 @@ make install PREFIX=~/Software/LocalInstall
 6. Cemac staff obtain the cemac-key from cemachelen
 7. Run `git-crypt unlock` to access the file when cloning. 
 
-**NB: Only works through command line not through things like atom**
-
 <hr> 
 
 ## Sharing keys:
 
 Export cemac keys
-`gpg --export-secret-key -a "CEMAC" > cemac_private.key`
-`gpg --export -a "CEMAC" > cemac_public.key`
+`gpg --export-secret-key -a "cemacgeneric" > cemac_private.key`
+`gpg --export -a "cemacgeneric" > cemac_public.key`
 
 Hand over the public and private keys...
 
@@ -67,6 +69,12 @@ Hand over the public and private keys...
 `gpg --allow-secret-key-import --import cemac_private.key`
 
 delete the `cemac_private.key` once  `gpg --list-secret-keys` shows the cemac key safely in your gpg secring
+
+## Unlocking files already git-crypted 
+
+Once you have installed the cemac key then you can run `git-crypt unlock` in the repo
+
+
  
 <hr> 
 
