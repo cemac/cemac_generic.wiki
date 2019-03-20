@@ -17,6 +17,7 @@ conda install -c conda-forge iris
      conda env export | grep -v "^prefix: " > environment.yml
      ```
    **NB** the grep pipe removes your personal prefix from the file
+
    **NB** conda must be the latest version (bug in the previous version missed pip packages)
 4. Tidy up to save space
 ```bash
