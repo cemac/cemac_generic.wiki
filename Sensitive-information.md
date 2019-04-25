@@ -26,7 +26,7 @@ make install PREFIX=$HOME/SW/bin
 
 **$HOME/SW/bin must be in your path to use git-crypt**
 
-## Implementation from scratch (skip if unlocking an already git-crypted file):
+## Implementation from scratch (skip to sharing keys if unlocking an already git-crypted file):
 
 0. Generating Keys (skip if using the cemac key)
  ```bash
@@ -59,16 +59,40 @@ make install PREFIX=$HOME/SW/bin
 
 ## Sharing keys:
 
-Export cemac keys
+**Exporting** cemac keys
 `gpg --export-secret-key -a "cemacgeneric" > cemac_private.key`
 `gpg --export -a "cemacgeneric" > cemac_public.key`
 
-Hand over the public and private keys...
+**Importing** the public and private keys...
 
 `gpg --import cemac_public.key`
+
+
 `gpg --allow-secret-key-import --import cemac_private.key`
 
-delete the `cemac_private.key` once  `gpg --list-secret-keys` shows the cemac key safely in your gpg secring
+
+You should see something like
+
+```bash 
+gpg: key 5A5E6934: public key "CEMAC (cemacgeneric) <cemac@leeds.ac.uk>" 
+imported
+gpg: Total number processed: 1
+gpg:               imported: 1  (RSA: 1)
+gpg: no ultimately trusted keys found
+
+
+gpg: key 5A5E6934: secret key imported
+gpg: key 5A5E6934: "CEMAC (cemacgeneric) <cemac@leeds.ac.uk>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg:       secret keys read: 1
+gpg:   secret keys imported: 1
+
+```
+
+**check** `gpg --list-secret-keys` shows the cemac key safely in your gpg secring
+
+**delete** the `cemac_private.key` 
 
 ## Unlocking files already git-crypted 
 
