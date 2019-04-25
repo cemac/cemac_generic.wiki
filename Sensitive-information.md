@@ -26,7 +26,9 @@ make install PREFIX=$HOME/SW/bin
 
 **$HOME/SW/bin must be in your path to use git-crypt**
 
-## Implementation from scratch (skip to sharing keys if unlocking an already git-crypted file):
+<hr>
+
+## Implementation from scratch (skip to [sharing-keys](#Sharing-keys) if unlocking an already git-crypted file):
 
 0. Generating Keys (skip if using the cemac key)
  ```bash
