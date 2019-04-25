@@ -2,7 +2,7 @@ CEMAC Documentations
 ----------------
 
 ##### 📚 General CEMAC:
-- [CEMAC CALANDER](CEMAC_CALANDER)
+- [CEMAC CALANDER](CEMAC-CALANDER)
 - [UNIX-tools](UNIX-tools)
 - [Gitter](Gitter)
 
