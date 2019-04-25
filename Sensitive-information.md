@@ -1,6 +1,13 @@
-:construction:  Test Case, in working progress :construction: 
+# CEMAC - Encrypting sensitive information on GitHub
 
-## Goal: **Develop CEMAC practice for storing sensitive information on public repositories**
+### Overview
+
+- [Description](#Description)
+- [Requirements](#Requirements)
+- [Installation](#Installation)
+- [Credentials](#Credentials)
+- [Encrypting](#Encrypting)
+- [Decrypting](#Decrypting)
 
 ## Description:
 
@@ -12,7 +19,9 @@ For many repositories, the code is open source some key information such as a pa
 * opensssl (standard on Leeds Centos)
 * gpg (standard on Leeds Centos)
 
-## Installation (UNIX):
+## Installation:
+
+(UNIX)
 
 See [documentation](https://github.com/AGWA/git-crypt/blob/master/INSTALL.md) for other platforms.
 
@@ -28,38 +37,10 @@ make install PREFIX=$HOME/SW/bin
 
 <hr>
 
-## Implementation from scratch (skip to [sharing-keys](#Sharing-keys) if unlocking an already git-crypted file):
 
-0. Generating Keys (skip if using the cemac key)
- ```bash
- gpg --gen-key
- ```
- * Select RSA and RSA (default), 4096 bits, doesn't expire, name and email, (o)kay
- * I created a key for myself and a cemac key to share
+## Credentials
 
-1. Initialise
- ```bash
- cd repo
- git-crypt init
- ```
-2. Create a .gitattributes file. An example is in this repository
-```bash
-*.key filter=git-crypt diff=git-crypt
-```
-
-4. Add users to git crypt
- `git-crypt add-gpg-user USER_ID`
-  e.g.
-  `git-crypt add-gpg-user cemac@leeds.ac.uk`
-5. Add and commit the file. Push to git.
-  * see [secret.key](https://github.com/cemac/cemac_generic/blob/master/secret.key)
-  * You can not view the file on git hub.
-6. Cemac staff obtain the cemac-key from cemachelen
-7. Run `git-crypt unlock` to access the file when cloning. 
-
-<hr> 
-
-## Sharing keys:
+**If using setting up new keys go to [Encrypting](#Encrypting)**
 
 **Exporting** cemac keys
 `gpg --export-secret-key -a "cemacgeneric" > cemac_private.key`
@@ -96,12 +77,49 @@ gpg:   secret keys imported: 1
 
 **delete** the `cemac_private.key` 
 
-## Unlocking files already git-crypted 
+<hr>
 
-Once you have installed the cemac key then you can run `git-crypt unlock` in the repo
+## Encrypting:
 
+*(skip to [Credentials](#Credentials) if unlocking an already git-crypted file)*
 
- 
+0. Generating Keys (skip if using the cemac key)
+ ```bash
+ gpg --gen-key
+ ```
+ * Select RSA and RSA (default), 4096 bits, doesn't expire, name and email, (o)kay
+ * I created a key for myself and a cemac key to share
+
+1. Initialise
+ ```bash
+ cd repo
+ git-crypt init
+ ```
+2. Create a .gitattributes file. An example is in this repository
+```bash
+*.key filter=git-crypt diff=git-crypt
+```
+
+4. Add users to git crypt
+ `git-crypt add-gpg-user USER_ID`
+  e.g.
+  `git-crypt add-gpg-user cemac@leeds.ac.uk`
+5. Add and commit the file. Push to git.
+  * see [secret.key](https://github.com/cemac/cemac_generic/blob/master/secret.key)
+  * You can not view the file on git hub.
+6. Cemac staff obtain the cemac-key from cemachelen
+7. Run `git-crypt unlock` to access the file when cloning. 
+
+<hr> 
+
+## Decrypting
+
+Once you have installed the cemac key then you can run:
+
+ `git-crypt unlock` 
+
+in the repo
+
 <hr> 
 
 ## Summary:
