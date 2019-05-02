@@ -63,5 +63,14 @@ git diff remotes/origin/master master
 
 # DOI 
 
-*coming soon*
-
+1. link your GitHub account with [zenodo](https://zenodo.org/)
+2. Make sure you have admin access (to allow webhooks to be created)
+3. Navigate to [https://zenodo.org/account/settings/github/](https://zenodo.org/account/settings/github/)
+4. Switch the flag on desired repository to on
+5. Create a Release - these files will appear on the DOI - make sure you are happy with the repo in it exact state
+6. Navigate to [https://zenodo.org/account/settings/github/](https://zenodo.org/account/settings/github/)
+7. Click on the badge for the repo and copy the markdown code into the READEME.md of the repo
+8. Wait a few mins and click on the DOI badge on the repo
+9. Edit the meta data, authors full names not github IDs, adtional authors, license, title may need modifies. **Save** and then **Publish**
+10. Share the DOI with relevant people
+11. All future releases will automatically update the DOI. Please check the meta data each time
