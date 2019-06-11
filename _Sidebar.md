@@ -23,3 +23,4 @@ CEMAC Documentations
 ##### 📚 Conference notes
 - [EMiT 2019](EMiT-2019)
 - [IP Workshop](Intellectual-Property-Workshop)
+- [OpenMP](OpenMP)
