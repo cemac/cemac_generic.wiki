@@ -2,7 +2,7 @@
 
 *link to slides*
 
-*course notes on MPI hybrid and optimization available on request from @cemachelen *
+*course notes on MPI hybrid and optimization available on request from @cemachelen*
 
 [bestpractice guides](http://www.intertwine-project.eu/best-practice-guides)
 
