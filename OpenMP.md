@@ -4,10 +4,10 @@
 
 [bestpractice guides](http://www.intertwine-project.eu/best-practice-guides)
 
-## OpenMP 5.0 and Hero 
+## OpenMP 4.5 and Hero 
 
-* [hero github](hero-OpenMP.github.com)
-* hero acceleration showed good efficiency
+* [hero github](https://github.com/pulp-platform/hero-sdk)
+* hero acceleration (fpga accleration) showed good efficiency
 * still has issues with gcc
 
 ## Accelerating OpenMP in Climate Models
