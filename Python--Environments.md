@@ -23,6 +23,7 @@ conda install -c conda-forge iris
 ```bash
 conda clean -t # Will remove tarballs
 conda clean -p # Will remove packages
+conda clean -a # Will do a full clean
 ```
 5. if you have multiple environments you made need a reminder of them:
 `conda env list`
@@ -30,3 +31,32 @@ conda clean -p # Will remove packages
 `conda env remove --name myenv`
 8. The environment can then be picked up again or shared via:
    * `conda env create -f environment.yml`
+
+### Additional information
+
+* To update an environment:
+`conda env update --prefix ./env --file environment.yml  --prune`
+
+* To give exact specifications
+`conda list --explicit > spec-file.txt`
+
+* Saving environment variables
+```bash
+cd $CONDA_PREFIX
+mkdir -p ./etc/conda/activate.d
+mkdir -p ./etc/conda/deactivate.d
+touch ./etc/conda/activate.d/env_vars.sh
+touch ./etc/conda/deactivate.d/env_vars.sh
+```
+in activate.d/env_vars.sh
+```bash
+export MY_KEY='secret-key-value'
+export MY_FILE=/path/to/my/file/
+```
+in deactivate.d/env_vars.sh
+```bash 
+unset MY_KEY
+unset MY_FILE
+```
+
+* **NB** wildcard versioning: set major and minor and allow wildcard patch number to pick up bug fixes etc
