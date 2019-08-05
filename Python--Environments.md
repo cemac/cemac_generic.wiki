@@ -14,9 +14,9 @@ conda install -c conda-forge iris
    * `conda list -e > requirements.txt` # Save all the info about packages to your folder
 3. To export to yml file (so that others can use the same environment)
    * ```
-     conda env export | grep -v "^prefix: " > environment.yml
+     conda env export --no-builds | grep -v "^prefix: " > environment.yml
      ```
-   **NB** the grep pipe removes your personal prefix from the file
+   **NB** the grep pipe removes your personal prefix from the file and the no builds option allow for less future failures
 
    **NB** conda must be the latest version (bug in the previous version missed pip packages)
 4. Tidy up to save space
