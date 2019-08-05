@@ -60,3 +60,4 @@ unset MY_FILE
 ```
 
 * **NB** wildcard versioning: set major and minor and allow wildcard patch number to pick up bug fixes etc
+ * can regex replace `([0-9]).([0-9]).([0-9])` with `$1.$2.*`
