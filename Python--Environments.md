@@ -5,6 +5,7 @@
 ```bash
 conda update conda
 conda update --all
+conda clean -a
 ```
 
 * Either download [anaconda3](https://www.anaconda.com/distribution/#linux)/[miniconda3](https://conda.io/en/latest/miniconda.html) (has both python 2 and 3 available) or use system anaconda (requires some extra configuration to allow working with user home dir rather than system.
