@@ -1,5 +1,12 @@
 # Managing different python environments
 
+**2019 - conda made big [improvements](https://www.anaconda.com/how-we-made-conda-faster-4-7/) to speed and space please use conda 4.7**
+
+```bash
+conda update conda
+conda update --all
+```
+
 * Either download [anaconda3](https://www.anaconda.com/distribution/#linux)/[miniconda3](https://conda.io/en/latest/miniconda.html) (has both python 2 and 3 available) or use system anaconda (requires some extra configuration to allow working with user home dir rather than system.
 
 1. Create a conda environment
