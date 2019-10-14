@@ -1,4 +1,5 @@
-# Managing different python environments
+
+:exclamation: 
 
 **2019 - conda made big [improvements](https://www.anaconda.com/how-we-made-conda-faster-4-7/) to speed and space please use conda 4.7**
 
@@ -7,6 +8,12 @@ conda update conda
 conda update --all
 conda clean -a
 ```
+
+:exclamation: 
+
+<hr>
+
+# Managing different python environments
 
 * Either download [anaconda3](https://www.anaconda.com/distribution/#linux)/[miniconda3](https://conda.io/en/latest/miniconda.html) (has both python 2 and 3 available) or use system anaconda (requires some extra configuration to allow working with user home dir rather than system.
 
