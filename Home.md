@@ -22,4 +22,4 @@ Here the team can create pages with useful documentation or repository maintenan
 # CEMAC GitHub Stats
 
 ![Clones](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Bar_clones.png)
-![lineviews](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Line-Views.png)
+![lineviews](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Views.png)
