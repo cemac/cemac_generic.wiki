@@ -23,3 +23,4 @@ Here the team can create pages with useful documentation or repository maintenan
 
 ![Clones](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Bar_clones.png)
 ![lineviews](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Views.png)
+![referrers](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/ReffererPie.png)
