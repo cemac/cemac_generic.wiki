@@ -21,7 +21,7 @@ Here the team can create pages with useful documentation or repository maintenan
 
 # CEMAC GitHub Stats
 
-![Clones](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Bar_clones_dec.png)
-![lineviews](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Views_dec.png)
-![referrers](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/ReffererPie_dec.png)
-![starsforks](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/Popular_repos.png)
+![Clones](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/Clones.png)
+![lineviews](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/Views.png)
+![referrers](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/ReffererPie.png)
+![starsforks](http://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/Popular_repos.png)
