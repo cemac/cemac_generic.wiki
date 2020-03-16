@@ -94,7 +94,7 @@ To break the connection from the VPN, press **Ctrl**+**C** in the shell.
 
 ## SSH
 
-### `remote-access.leeds.ac.uk`
+### Centrally provided Linux systems accessible via SSH
 
 There is a centrally provided system named `remote-access.leeds.ac.uk`, which can be connected to via SSH by (I _think_) anyone with a University of Leeds username and password.
 
