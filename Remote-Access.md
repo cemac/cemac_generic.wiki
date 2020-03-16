@@ -17,7 +17,9 @@ None of these systems are maintained by CEMAC, and though we may be able to advi
 * [VPN](#vpn)
 * [SSH](#ssh)
 * [Graphical Linux](#graphical-linux)
+* [Windows Desktop](#windows-desktop)
 * [JASMIN](#jasmin)
+* [Further Notes](#further-notes)
 
 ### Considerations
 
@@ -27,7 +29,7 @@ If there is work which you are able to complete without connecting in to the Uni
 
 If working remotely, it is important to make sure anything you do is backed up regurlarly, for example if you are synchronising your work using `git` via a service such as GitHub or GitLab (there is a version of the Software Carpentry Git notes available [here](https://cemac.github.io/sc-git/), if they may be of interest), or synchronising your files with the OneDrive service provided via the University's subscription to Office365.
 
-There are some notes provided by Central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files, notes [here](https://rclone.org/onedrive/).
+There are some notes provided by central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files, notes [here](https://rclone.org/onedrive/).
 
 If connecting to a system on campus remotely, it is worth keeping an eye on how much resources your processes are consuming on busy machines (e.g. `see-gw-01`, `foe-linux`), for example using the `top` command. 
 
@@ -153,7 +155,7 @@ Connecting to `foe-linux` name (e.g. `ssh foe-linux`) will open a session on one
 * `foe-linux-03`
 * `foe-linux-04`
 
-There are some further notes regarding connecting to Earth and Environment systems via SSH on the Central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013850).
+There are some further notes regarding connecting to Earth and Environment systems via SSH on the central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013850).
 
 ### Configuring SSH clients on remote machines
 
@@ -199,11 +201,29 @@ Once connected to the University [VPN](#vpn), it is possible to connect to the `
 
 There are further notes regarding this system available via the central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013852).
 
+## Windows desktop
+
+### Faculty Windows servers
+
+There are three Windows terminal servers within Environment, which are accessible via a remote desktop client, once connected to the [VPN](#vpn):
+
+* `foe-rdsh-01.leeds.ac.uk`
+* `foe-rdsh-02.leeds.ac.uk`
+* `foe-rdsh-03.leeds.ac.uk`
+
+Most / all (?) Windows systems should include a remote desktop connection client, for Apple systems a Microsoft remote desktop client should be available from the Apple 'App Store', for Linux systems clients such as `rdesktop` and `xfreerdp` can be used to connect.
+
+When connecting to these machines, you may need to specify the usernamed in the form `DS\username`.
+
+### Desktop Anywhere
+
+The centrally provided Desktop Anywhere system provides an Environment which is more limited and generally worse performing than the Faculty Windows systems but may provide everything which is required for some work. The documentation is available [here](https://leeds.service-now.com/it?id=kb_article&sys_id=7f1fb1680f467e0089d7f55be1050e02).
+
 ## JASMIN
 
-The [JASMIN web pages](https://help.jasmin.ac.uk/category/158-getting-started) include lots of helpful informatino about how to connect to and use their systems.
+The [JASMIN web pages](https://help.jasmin.ac.uk/category/158-getting-started) include lots of helpful information about how to connect to and use their systems.
 
-It is worth noting that they have three login systems which are remotely accesible via SSH:
+It is worth noting that they have three login systems which are remotely accessible via SSH:
 
 * `jasmin-login1.ceda.ac.uk`
 * `jasmin-login2.ceda.ac.uk`
@@ -215,5 +235,7 @@ However, it is possible to connect directly to `jasmin-login2` from any remote c
 
 It is possible to connect to certain JASMIN system using the X2Go client, and there are some notes available [here](https://help.jasmin.ac.uk/article/4475-graphical-linux-desktop-access-using-x2go). The connection requires creating tunnels via SSH, and does work well enough, but may be too fiddly for some ... !
 
+## Further Notes
 
+The central IT folks provide further notes on working remotely [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0013832).
 
