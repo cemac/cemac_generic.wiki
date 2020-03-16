@@ -52,30 +52,41 @@ If using a Linux system, the OpenConnect software can be used to connect to the 
 
 Most Linux distributions will have OpenConnect packages available in their standard repositories. Installation will vary depending on distribution, for example:
 
-* dnf package manger:
+dnf package manger:
 
 ```
 sudo dnf install openconnect
 ```
 
-* yum package manager:
+yum package manager:
 
 ```
 sudo yum install openconnect
 ```
 
-* apt package manager:
+apt package manager:
 
 ```
 sudo apt-get install openconnect
 ```
 
-* pacman package manager:
+pacman package manager:
 
 ```
 sudo pacman -S openconnect
 ```
 
+Once the OpenConnect software is installed, a connection to the University VPN can be made from a shell. `sudo` privileges are required:
+
+```
+sudo openconnect -u username --juniper vpn.leeds.ac.uk
+```
+
+Replace `username` as appropriate.
+
+There will be some informational output as the connection is made, and a prompt for the Leeds password will be presented. The connection to the University VPN should then complete, but the process will remain in the foreground until the connection is broken.
+
+To break the connection from the VPN, press 'Ctrl'+'C' in the shell.
 
 
 
