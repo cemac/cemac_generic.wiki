@@ -15,6 +15,7 @@ None of these systems are maintained by CEMAC, and though we may be able to advi
 * [Email](#email)
 * [VPN](#vpn)
 * [SSH](#ssh)
+* [Graphical Linux](#graphical-linux)
 
 
 ## Email
@@ -155,7 +156,9 @@ User earzzz
 
 This would enable the command `ssh system-999` to be run on the remote computer, which would then connect through `see-gw-01` to `system-999` using the correct University username.
 
-The SSH configuration file is also used by other SSH based tools, such as `scp` or `rsync`, so in this example it would also be possible to `scp system-999:/path/to/file .`.
+The SSH configuration file is also used by other SSH based tools, such as `scp` or `rsync`, so in this example it would also be possible to run commands such as `scp system-999:/path/to/file .`
+
+## Graphical Linux
 
 
 
