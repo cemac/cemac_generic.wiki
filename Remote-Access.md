@@ -14,6 +14,7 @@ None of these systems are maintained by CEMAC, and though we may be able to advi
 
 * [Email](#email)
 * [VPN](#vpn)
+* [SSH](#ssh)
 
 
 ## Email
@@ -91,7 +92,36 @@ There will be some informational output as the connection is made, and a prompt 
 
 To break the connection from the VPN, press **Ctrl**+**C** in the shell.
 
+## SSH
 
+### `remote-access.leeds.ac.uk`
+
+There is a centrally provided system named `remote-access.leeds.ac.uk`, which can be connected to via SSH by (I _think_) anyone with a University of Leeds username and password.
+
+The `remote-access` system is intended only to be used as a gateway to connect on to other systems in the University, and does not have access to any networked storage.
+
+The Earth and Environment systems which will be accessible from `remote-access` are:
+
+* `see-gw-01` (Staff and postgraduate students)
+* `foe-linux`
+
+Connecting to `foe-linux` name (e.g. `ssh foe-linux`) will open a session on one of these machines, which can also be connected to directly:
+
+* `foe-linux-01`
+* `foe-linux-02`
+* `foe-linux-03`
+* `foe-linux-04`
+
+### Earth and Environment Linux systems accessible via SSH
+
+The following Linux systems within Earth and Environment are accessible via SSH from outside the University network:
+
+* `see-gw-01`
+* `foe-linux-01`
+
+SSH access to these systems from outside the University network is available only to those usernames for which access has been requested.
+
+SSH access to these systems can be requested by contacting the central IT support folks.
 
 
 
