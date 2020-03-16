@@ -25,21 +25,63 @@ Imap server details:
 
 |||
 | --- | --- |
-| Server Name | outlook.office365.com |
-| Port | 993 |
-| Connection Security | SSL/TLS |
-| Authentication Method | Username and Password |
-| Username | username@leeds.ac.uk |
+| **Server Name** | outlook.office365.com |
+| **Port** | 993 |
+| **Connection Security** | SSL/TLS |
+| **Authentication Method** | Username and Password |
+| **Username** | username@leeds.ac.uk |
 
 SMTP Server details
 
 |||
 | --- | --- |
-| Server Name |	smtp.office365.com |
-| Port | 587 |
-| Connection Security |	TLS |
-| Authentication Method | Username and Password |
-| Username | username@leeds.ac.uk |
+| **Server Name** |	smtp.office365.com |
+| **Port** | 587 |
+| **Connection Security** |	TLS |
+| **Authentication Method** | Username and Password |
+| **Username** | username@leeds.ac.uk |
+
+
+## VPN
+
+The University provides a service via a Juniper VPN device. Once connected to the University VPN, various on campus system can be accessed via the VPN connection.
+
+The University of Leeds IT documentation regarding the VPN can be found [here](https://leeds.service-now.com/it?id=kb_category&kb_category=75ff1368db7ffbc48b6583305b961977)
+
+If using a Linux system, the OpenConnect software can be used to connect to the VPN, and this is available in the standard repositories for most Linux distributions, for example:
+
+Most Linux distributions will have OpenConnect packages available in their standard repositories. Installation will vary depending on distribution, for example:
+
+* dnf package manger:
+
+```
+sudo dnf install openconnect
+```
+
+* yum package manager:
+
+```
+sudo yum install openconnect
+```
+
+* apt package manager:
+
+```
+sudo apt-get install openconnect
+```
+
+* pacman package manager:
+
+```
+sudo pacman -S openconnect
+```
+
+
+
+
+
+
+
 
 
 
