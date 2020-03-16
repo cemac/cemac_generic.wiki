@@ -27,7 +27,7 @@ During periods where lots of people are working remotely, it can increase the lo
 
 If there is work which you are able to complete without connecting in to the University, that may help reduce the load on the campus systems.
 
-If working remotely, it is important to make sure anything you do is backed up regurlarly, for example if you are synchronising your work using `git` via a service such as GitHub or GitLab (there is a version of the Software Carpentry Git notes available [here](https://cemac.github.io/sc-git/), if they may be of interest), or synchronising your files with the OneDrive service provided via the University's subscription to Office365.
+If working remotely, it is important to make sure anything you do is backed up regularly, for example if you are synchronising your work using `git` via a service such as GitHub or GitLab (there is a version of the Software Carpentry Git notes available [here](https://cemac.github.io/sc-git/), if they may be of interest), or synchronising your files with the OneDrive service provided via the University's subscription to Office365.
 
 There are some notes provided by central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files, notes [here](https://rclone.org/onedrive/).
 
@@ -68,7 +68,7 @@ The University provides a service via a Juniper VPN device. Once connected to th
 
 The University of Leeds IT documentation regarding the VPN can be found [here](https://leeds.service-now.com/it?id=kb_category&kb_category=75ff1368db7ffbc48b6583305b961977)
 
-There is a limit to the number of simultaneous connections which can be made to the University VPN, so when there are times when a large number of people may be working remotely, this limit may be reached and a conneciton will not be possible. It is good practice to make sure the connecting to the VPN is closed when not in use, and this will also help to avoid using licenses unnecessarily.
+There is a limit to the number of simultaneous connections which can be made to the University VPN, so when there are times when a large number of people may be working remotely, this limit may be reached and a connection will not be possible. It is good practice to make sure the connecting to the VPN is closed when not in use, and this will also help to avoid using licenses unnecessarily.
 
 If using a Linux system, the OpenConnect software can be used to connect to the VPN, and this is available in the standard repositories for most Linux distributions, for example:
 
