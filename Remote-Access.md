@@ -123,6 +123,49 @@ SSH access to these systems from outside the University network is available onl
 
 SSH access to these systems can be requested by contacting the central IT support folks.
 
+### Earth and Environment Linux systems accessible via SSH via the VPN
+
+Once connected to the [#vpn](VPN), the following Linux systems within Earth and Environment are accessible via SSH:
+
+* `see-gw-01` (Staff and postgraduate students)
+* `foe-linux`
+
+Connecting to `foe-linux` name (e.g. `ssh foe-linux`) will open a session on one of these machines, which can also be connected to directly:
+
+* `foe-linux-01`
+* `foe-linux-02`
+* `foe-linux-03`
+* `foe-linux-04`
+
+### Configuring SSH clients on remote machines
+
+Some SSH useful configuration options can be set on remote machines to make connecting to systems within the University more simple.
+
+The SSH configuration file is located at `~/.ssh/config`, and if the file does not exist, it can be created, and will then be used by the SSH program.
+
+If using a Linux or Apple computer, SSH client programs will most liekly already be installed. If using a Windows system various SSH client programs are available, such as [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) and [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html). The MobaXterm program provides a shell from which the `~/.ssh/config` file can be created (you may need to make sure that the persistent home directory setting is enabled in the configuration options).
+
+If your username was `earzzz`, and you wanted to connect to the system `system-999` within Earth and Environment via the host `see-gw-01.leeds.ac.uk` in a single command, an entry could be added to the `~/.ssh/config` file such as:
+
+```
+Host system-999
+ProxyJump earzzz@see-gw-01.leeds.ac.uk
+User earzzz
+```
+
+This would enable the command `ssh system-999` to be run on the remote computer, which would then connect through `see-gw-01` to `system-999` using the correct University username.
+
+The SSH configuration file is also used by other SSH based tools, such as `scp` or `rsync`, so in this example it would also be possible to `scp system-999:/path/to/file .`.
+
+
+
+
+
+
+
+
+
+
 
 
 
