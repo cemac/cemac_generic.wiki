@@ -17,6 +17,7 @@ None of these systems are maintained by CEMAC, and though we may be able to advi
 * [VPN](#vpn)
 * [SSH](#ssh)
 * [Graphical Linux](#graphical-linux)
+* [JASMIN](#jasmin)
 
 ### Considerations
 
@@ -24,13 +25,13 @@ During periods where lots of people are working remotely, it can increase the lo
 
 If there is work which you are able to complete without connecting in to the University, that may help reduce the load on the campus systems.
 
-If working remotely, it is important to make sure anything you do is backed up regurlarly, for example if you are synchronising your work using `git` via a service such as GitHub or GitLab (we have a version of the Software Carpentry Git notes available [here](https://cemac.github.io/sc-git/), if they may be of interest, or synchronising your files with the OneDrive service provided via the University's subscription to Office365.
+If working remotely, it is important to make sure anything you do is backed up regurlarly, for example if you are synchronising your work using `git` via a service such as GitHub or GitLab (there is a version of the Software Carpentry Git notes available [here](https://cemac.github.io/sc-git/), if they may be of interest), or synchronising your files with the OneDrive service provided via the University's subscription to Office365.
 
 There are some notes provided by Central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files, notes [here](https://rclone.org/onedrive/).
 
 If connecting to a system on campus remotely, it is worth keeping an eye on how much resources your processes are consuming on busy machines (e.g. `see-gw-01`, `foe-linux`), for example using the `top` command. 
 
-The thing most likely to cause issues is if all of the system memory is used up, so it is worth keeping and eye on memory usage, otherwise thse systems should be able to cope with large numbers of simultaneous users.
+The thing most likely to cause issues is if all of the system memory is used up, so it is worth keeping and eye on memory usage, otherwise these systems should be able to cope with large numbers of simultaneous users.
 
 ## Email
 
@@ -198,16 +199,21 @@ Once connected to the University [VPN](#vpn), it is possible to connect to the `
 
 There are further notes regarding this system available via the central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013852).
 
+## JASMIN
 
+The [JASMIN web pages](https://help.jasmin.ac.uk/category/158-getting-started) include lots of helpful informatino about how to connect to and use their systems.
 
+It is worth noting that they have three login systems which are remotely accesible via SSH:
 
+* `jasmin-login1.ceda.ac.uk`
+* `jasmin-login2.ceda.ac.uk`
+* `cems-login1.cems.rl.ac.uk`
 
+The hosts `jasmin-login1` and `cems-login1` are configured to accept connections only from academic institutions - you wouldn't be able to connect directly to these systems from a computer at home.
 
+However, it is possible to connect directly to `jasmin-login2` from any remote connection. If you wish to connect directly to `jasmin-login2` from a remote system, remember that you will need a copy of your SSH private key.
 
-
-
-
-
+It is possible to connect to certain JASMIN system using the X2Go client, and there are some notes available [here](https://help.jasmin.ac.uk/article/4475-graphical-linux-desktop-access-using-x2go). The connection requires creating tunnels via SSH, and does work well enough, but may be too fiddly for some ... !
 
 
 
