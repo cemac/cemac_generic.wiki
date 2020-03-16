@@ -23,6 +23,7 @@ The Office365 web interface can be accessed at [https://office365.leeds.ac.uk](h
 
 Imap server details:
 
+| --- | --- |
 | Server Name | outlook.office365.com |
 | Port | 993 |
 | Connection Security | SSL/TLS |
@@ -31,6 +32,7 @@ Imap server details:
 
 SMTP Server details
 
+| --- | --- |
 | Server Name |	smtp.office365.com |
 | Port | 587 |
 | Connection Security |	TLS |
