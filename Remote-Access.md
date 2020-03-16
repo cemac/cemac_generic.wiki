@@ -48,6 +48,8 @@ The University provides a service via a Juniper VPN device. Once connected to th
 
 The University of Leeds IT documentation regarding the VPN can be found [here](https://leeds.service-now.com/it?id=kb_category&kb_category=75ff1368db7ffbc48b6583305b961977)
 
+There is a limit to the number of simultaneous connections which can be made to the University VPN, so when there are times when a large number of people may be working remotely, this limit may be reached and a conneciton will not be possible. It is good practice to make sure the connecting to the VPN is closed when not in use, and this will also help to avoid using licenses unnecessarily.
+
 If using a Linux system, the OpenConnect software can be used to connect to the VPN, and this is available in the standard repositories for most Linux distributions, for example:
 
 Most Linux distributions will have OpenConnect packages available in their standard repositories. Installation will vary depending on distribution, for example:
