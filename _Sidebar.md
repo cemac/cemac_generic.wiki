@@ -1,5 +1,5 @@
-CEMAC Documentations
-----------------
+CEMAC Documentation
+-------------------
 
 ##### 📚 General CEMAC:
 - [CEMAC Calendar](CEMAC-Calendar)
