@@ -143,7 +143,7 @@ SSH access to these systems can be requested by contacting the central IT suppor
 
 ### Earth and Environment Linux systems accessible via SSH via the VPN
 
-Once connected to the [#vpn](VPN), the following Linux systems within Earth and Environment are accessible via SSH:
+Once connected to the [VPN](#vpn), the following Linux systems within Earth and Environment are accessible via SSH:
 
 * `see-gw-01` (Staff and postgraduate students)
 * `foe-linux`
