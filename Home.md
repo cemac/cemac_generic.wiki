@@ -18,6 +18,7 @@ Here the team can create pages with useful documentation or repository maintenan
 2. [Python Environments](https://github.com/cemac/cemac_generic/wiki/Python-Environments)
 3. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
 4. [UNIX tools](https://github.com/cemac/cemac_generic/wiki/UNIX-tools)
+5. [Remote Access](https://github.com/cemac/cemac_generic/wiki/Remote-Access)
 
 # CEMAC GitHub Stats
 
