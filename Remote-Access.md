@@ -138,6 +138,8 @@ Connecting to `foe-linux` name (e.g. `ssh foe-linux`) will open a session on one
 * `foe-linux-03`
 * `foe-linux-04`
 
+There are some further notes regarding connecting to Earth and Environment systems via SSH on the Central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013850).
+
 ### Configuring SSH clients on remote machines
 
 Some SSH useful configuration options can be set on remote machines to make connecting to systems within the University more simple.
@@ -160,10 +162,27 @@ The SSH configuration file is also used by other SSH based tools, such as `scp` 
 
 ## Graphical Linux
 
+Connecting to Linux via SSH with X11 forwarding enabled (`ssh -X`, `ssh -Y`) will allow any graphical output from programs to be displayed. You will need to remember to add the SSH option (`-X`, `-Y`) if connecting onwards to other hosts.
 
+Though this method works, performance is generally quite poor when working away from campus.
 
+### X2Go
 
+The `foe-linux` systems within Earth and Environment have [X2Go](https://wiki.x2go.org/) software installed, which handles graphical output efficiently, and is recommended for working remotely with graphical programs.
 
+There are some notes on how to get connected on the central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013851).
+
+X2Go makes connections via SSH, so the same restrictions on SSH connections as mentioned above apply. If a connection to the University [VPN](#vpn) is made, it should be possible to connect to any of the `foe-linux` systems from the X2Go client.
+
+If you do not wish to load a whole desktop session remotely, a terminal can be selected as the session type. Within the session configuration set *Session type* to *Single application* and select *terminal* from the drop down menu.
+
+### Connecting via web browser
+
+Once connected to the University [VPN](#vpn), it is possible to connect to the `foe-linux` systems via web browser at the address:
+
+* [https://www.see.leeds.ac.uk/linux/desktop/](https://www.see.leeds.ac.uk/linux/desktop/)
+
+There are further notes regarding this system available via the central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013852).
 
 
 
