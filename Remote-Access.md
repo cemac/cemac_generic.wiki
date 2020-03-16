@@ -86,7 +86,7 @@ Replace `username` as appropriate.
 
 There will be some informational output as the connection is made, and a prompt for the Leeds password will be presented. The connection to the University VPN should then complete, but the process will remain in the foreground until the connection is broken.
 
-To break the connection from the VPN, press 'Ctrl'+'C' in the shell.
+To break the connection from the VPN, press **Ctrl**+**C** in the shell.
 
 
 
