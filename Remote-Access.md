@@ -16,6 +16,7 @@ None of these systems are maintained by CEMAC, and though we may be able to advi
 * [Email](#email)
 * [VPN](#vpn)
 * [SSH](#ssh)
+* [File Transfers](#file-transfers)
 * [Graphical Linux](#graphical-linux)
 * [Windows Desktop](#windows-desktop)
 * [JASMIN](#jasmin)
@@ -176,6 +177,56 @@ User earzzz
 This would enable the command `ssh system-999` to be run on the remote computer, which would then connect through `see-gw-01` to `system-999` using the correct University username.
 
 The SSH configuration file is also used by other SSH based tools, such as `scp` or `rsync`, so in this example it would also be possible to run commands such as `scp system-999:/path/to/file .`
+
+## File Transfers
+
+Where possible, it might be more suitable to use services such as GitHub, GitLab, or OneDrive where possible, for synchronising files between different machines.
+
+There are some notes provided by central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files, notes [here](https://rclone.org/onedrive/).
+
+### SSH based file transfers
+
+SSH based file transfers, using programs such as `scp` or `sftp`, or graphical tools such as [FileZilla](https://filezilla-project.org/) or [WinSCP](https://winscp.net/), as restricted by the same restrictions as mentioned as above - request has to requested for direct SSH access to `see-gw-01` and `foe-linux-01`, and `see-gw-01` as well as the `foe-linux` systems can be accessed once connected to the [VPN](#vpn).
+
+It is worth noting that file transfer speeds from VPN connections can be quite slow ...
+
+### Windows file share based transfers
+
+Once connected to the VPN, it is possible to access storage systems within the School via Windows file shares.
+
+When accessing files via the Windows shares, it is likely that you will be prompted for credentials to access the the files, and will need to enter your username in the for `DS\username`.
+
+To access your home directory files, the file server will either be `see-fs-01`, `see-fs-02` or `foe-fs-01` - if you run `echo ${HOME}`, that should provide the answer.
+
+From a remote Windows system, the path to the home directory files will be `\\file-server.leeds.ac.uk\username`. If your username is `earzzz` and your home directory is located on the file server `see-fs-01`, the path to your home directory files would be:
+
+```
+\\see-fs-01.leeds.ac.uk\earzzz
+```
+
+In Windows, the file share path can be entered in to the address bar of a file browser window, or it is also possible to [map a network drive](https://support.microsoft.com/en-gb/help/4026635/windows-map-a-network-drive) to the location.
+
+From an Apple or Linux system, the same files should be accessible via the path:
+
+```
+smb://see-fs-01.leeds.ac.uk/earzzz
+```
+
+From an Apple computer, the path can be entered in to the options within *Finder* > *Go* > *Connect to server*. From a Linux desktop session, it should be possible to enter the path in to the address bar of a file browser (provided all required components are installed).
+
+Access to the large volume file systems in the Faculty (where the file systems are usually named in a similar form to `a999`), is available via the file server `envdfs.leeds.ac.uk`.
+
+For example the files system `a999` should be available from a Windows system using the path:
+
+```
+\\envdfs.leeds.ac.uk\a999
+```
+
+or from an Apple or Linux systems using the path:
+
+```
+smb://envdfs.leeds.ac.uk/a999
+```
 
 ## Graphical Linux
 
