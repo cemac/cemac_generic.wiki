@@ -170,8 +170,8 @@ If your username was `earzzz`, and you wanted to connect to the system `system-9
 
 ```
 Host system-999
-ProxyJump earzzz@see-gw-01.leeds.ac.uk
-User earzzz
+  ProxyJump earzzz@see-gw-01.leeds.ac.uk
+  User earzzz
 ```
 
 This would enable the command `ssh system-999` to be run on the remote computer, which would then connect through `see-gw-01` to `system-999` using the correct University username.
