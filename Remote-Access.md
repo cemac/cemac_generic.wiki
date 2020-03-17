@@ -19,6 +19,7 @@ None of these systems are maintained by CEMAC, and though we may be able to advi
 * [File Transfers](#file-transfers)
 * [Graphical Linux](#graphical-linux)
 * [Windows Desktop](#windows-desktop)
+* [ARC](#arc)
 * [JASMIN](#jasmin)
 * [Further Notes](#further-notes)
 
@@ -194,7 +195,7 @@ It is worth noting that file transfer speeds from VPN connections can be quite s
 
 Once connected to the VPN, it is possible to access storage systems within the School via Windows file shares.
 
-When accessing files via the Windows shares, it is likely that you will be prompted for credentials to access the the files, and will need to enter your username in the for `DS\username`.
+When accessing files via the Windows shares, it is likely that you will be prompted for credentials to access the files, and will need to enter your username in the for `DS\username`.
 
 To access your home directory files, the file server will either be `see-fs-01`, `see-fs-02` or `foe-fs-01` - if you run `echo ${HOME}`, that should provide the answer.
 
@@ -269,6 +270,14 @@ When connecting to these machines, you may need to specify the usernamed in the 
 ### Desktop Anywhere
 
 The centrally provided Desktop Anywhere system provides an Environment which is more limited and generally worse performing than the Faculty Windows systems but may provide everything which is required for some work. The documentation is available [here](https://leeds.service-now.com/it?id=kb_article&sys_id=7f1fb1680f467e0089d7f55be1050e02).
+
+## ARC
+
+The University of Leeds [ARC](https://arc.leeds.ac.uk/) systems can not be accessed directly from outside of the University network.
+
+The ARC systems can be accessed remotely by first connecting to the [VPN](#vpn), or by first connecting to a SSH gateway service to which you have access (e.g. `remote-access.leeds.ac.uk`, `see-gw-01.leeds.ac.uk`).
+
+The central IT notes are available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0013720).
 
 ## JASMIN
 
