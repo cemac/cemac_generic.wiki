@@ -33,7 +33,7 @@ If working remotely, it is important to make sure anything you do is backed up r
 
 There are some notes provided by central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files, notes [here](https://rclone.org/onedrive/).
 
-If connecting to a system on campus remotely, it is worth keeping an eye on how much resources your processes are consuming on busy machines (e.g. `see-gw-01`, `foe-linux`), for example using the `top` command. 
+If connecting to a system on campus remotely, it is worth keeping an eye on how much resources your processes are consuming on busy machines (e.g. `see-gw-01`, `foe-linux`), for example using the `top` command.
 
 The thing most likely to cause issues is if all of the system memory is used up, so it is worth keeping and eye on memory usage, otherwise these systems should be able to cope with large numbers of simultaneous users.
 
@@ -43,7 +43,7 @@ The University of Leeds email system is hosted by Microsoft's Office365 service.
 
 The Office365 web interface can be accessed at [https://office365.leeds.ac.uk](https://office365.leeds.ac.uk).
 
-Imap server details:
+IMAP server details:
 
 |||
 | --- | --- |
@@ -51,18 +51,17 @@ Imap server details:
 | **Port** | 993 |
 | **Connection Security** | SSL/TLS |
 | **Authentication Method** | Username and Password |
-| **Username** | username@leeds.ac.uk |
+| **Username** | `username@leeds.ac.uk` |
 
 SMTP Server details
 
 |||
 | --- | --- |
-| **Server Name** |	smtp.office365.com |
+| **Server Name** | smtp.office365.com |
 | **Port** | 587 |
-| **Connection Security** |	TLS |
+| **Connection Security** | TLS |
 | **Authentication Method** | Username and Password |
-| **Username** | username@leeds.ac.uk |
-
+| **Username** | `username@leeds.ac.uk` |
 
 ## VPN
 
