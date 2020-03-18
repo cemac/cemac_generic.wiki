@@ -244,6 +244,14 @@ X2Go makes connections via SSH, so the same restrictions on SSH connections as m
 
 If you do not wish to load a whole desktop session remotely, a terminal can be selected as the session type. Within the session configuration set *Session type* to *Single application* and select *terminal* from the drop down menu.
 
+#### X2Go via SSH Tunnel
+
+The X2Go software includes capability for tunneling the connection via a gateway SSH server, which can be useful if there are issues connecting to the VPN ...
+
+For example, if you wished to connect to one of the `foe-linux` machines, you could tunnel the connection via the central [SSH](#ssh) gateway `remote-access.leeds.ac.uk`.
+
+In the X2Go session preferences, selecting the *Use Proxy server for SSH connection* option will the relevant settings, where the *Type* should be set to *SSH*, and the *Host* can be set to `remote-access.leeds.ac.uk`. The *Login* option also needs to be set, but selecting the *Same login as X2Go Server* and *Same password as on X2Go server* options should be appropriate for University system.
+
 ### Connecting via web browser
 
 Once connected to the University [VPN](#vpn), it is possible to connect to the `foe-linux` systems via web browser at the address:
