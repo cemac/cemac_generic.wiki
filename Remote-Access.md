@@ -35,7 +35,7 @@ There are some notes provided by central IT regarding OneDrive available [here](
 
 If connecting to a system on campus remotely, it is worth keeping an eye on how much resources your processes are consuming on busy machines (e.g. `see-gw-01`, `foe-linux`), for example using the `top` command.
 
-The thing most likely to cause issues is if all of the system memory is used up, so it is worth keeping and eye on memory usage, otherwise these systems should be able to cope with large numbers of simultaneous users.
+The thing most likely to cause issues (other than unpredictable network problems, file server problems, power cuts ...) is if all of the system memory is used up, so it is worth keeping and eye on memory usage, otherwise these systems should be able to cope with large numbers of simultaneous users.
 
 ## Email
 
@@ -272,7 +272,43 @@ There are three Windows terminal servers within Environment, which are accessibl
 
 Most / all (?) Windows systems should include a remote desktop connection client, for Apple systems a Microsoft remote desktop client should be available from the Apple 'App Store', for Linux systems clients such as `rdesktop` and `xfreerdp` can be used to connect.
 
-When connecting to these machines, you may need to specify the usernamed in the form `DS\username`.
+When connecting to these machines, you may need to specify the username in the form `DS\username`.
+
+### Windows desktop session via SSH tunnel
+
+If there are issues connecting to the VPN, it is possible to connect to the Windows terminal servers through a SSH tunnel.
+
+If connecting from a Windows system, the [MobaXterm](https://mobaxterm.mobatek.net/download-home-edition.html) has SSH tunneling functionality built in:
+
+* Create a new session (*Session* > *New session*)
+* Select *RDP*
+* Enter the name of the machine to which you wish to connect in the *Remote host* box (e.g. `foe-rdsh-02.leeds.ac.uk`)
+* Enter your username in the form `DS\username` in the *Username* box
+* Select the *Network settings* tab, and tick in *Connect through SSH gateway*
+* Enter the name of the *Gateway SSH server* (probably `remote-access.leeds.ac.uk`, `see-gw-01.leeds.ac.uk` or `foe-linux-01.leeds.ac.uk`)
+* Enter your username (without the `DS\` prefix) in the *Network setting* > *User* box
+
+Click the *OK* button, and the session should connect, and be saved in your MobaXterm session list.
+
+From a Linux system or an Apple system with the `ssh` program installed, there are various ways in which a tunnel can be created ... If your username was `earzzz` and you wished to create a tunnel to the Windows system `foe-rdsh-01.leeds.ac.uk` via the SSH gateway `remote-access.leeds.ac.uk`, you could run a command such as:
+
+```
+ssh -L 3389:foe-rdsh-01.leeds.ac.uk:3389 earzzz@remote-access.leeds.ac.uk cat
+```
+
+The `-L` option specifies the local port which will be forwarded to the specified port on the remote machine (`local_port:remote_host:remote_port`), `earzzz@remote-access.leeds.ac.uk` specifies the connection information for the SSH gateway host and the `cat` command is used to keep the connection open.
+
+Once connected, the process will 'hang' in the terminal.
+
+It should then be possible to point a remote desktop client at `localhost`, and the connect through to the remote Windows system.
+
+Both the local and remote port are set to `3389` in this example, which is the default port for remote desktop connection, to make things slightly easier. If you select a different local port, e.g.:
+
+```
+ssh -L 8889:foe-rdsh-01.leeds.ac.uk:3389 earzzz@remote-access.leeds.ac.uk cat
+```
+
+you will need to specify this in your remote desktop client, connecting to `localhost:8889` rather than `localhost`.
 
 ### Desktop Anywhere
 
