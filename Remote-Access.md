@@ -310,6 +310,8 @@ ssh -L 8889:foe-rdsh-01.leeds.ac.uk:3389 earzzz@remote-access.leeds.ac.uk cat
 
 you will need to specify this in your remote desktop client, connecting to `localhost:8889` rather than `localhost`.
 
+Once you have finished working on the remote machine, you can press **Ctrl**+**C** in the 'hanging' terminal to break the SSH connection.
+
 ### Desktop Anywhere
 
 The centrally provided Desktop Anywhere system provides an Environment which is more limited and generally worse performing than the Faculty Windows systems but may provide everything which is required for some work. The documentation is available [here](https://leeds.service-now.com/it?id=kb_article&sys_id=7f1fb1680f467e0089d7f55be1050e02).
