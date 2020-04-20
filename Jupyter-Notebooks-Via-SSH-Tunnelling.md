@@ -32,7 +32,7 @@ c.NotebookApp.port = 5566
 [I 11:48:41.622 NotebookApp] http://foe-linux-03.leeds.ac.uk:5566/
 ```
 7. [detach screen](https://linuxize.com/post/how-to-use-linux-screen/): `ctr+ a`+`ctrl +d`
-8. On your home computer (linux or mac) edit or create file `~/.shh/config` to contain the lines
+8. On your home computer (linux or mac) edit or create file `~/.shh/config` to contain the lines (as referenced in our [remote access page](Remote-Access))
 ```
 Host remote-access
      User <leeds-user-name>
@@ -52,7 +52,7 @@ Host foe-03
      Proxycommand ssh -qremote-access -W %h:%p
 ```
 *You need config for a gateway machine: e.g. remote access or see-gw-01 and the machine you are running the notebook on*
-9. generate key and copy keys to access to leeds systems as outlined in our [remote access]() page
+9. generate key and copy keys to access to leeds systems as outlined in our [remote access](Remote-Access) page
    * `ssh-keygen -t rsa` *name something like `id_rsa_work` to match identity file in the config file you just created*
    * `ssh-copy-id earhbu@see-gw-01`
 10. Now tunnel in
