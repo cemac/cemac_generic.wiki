@@ -56,8 +56,8 @@ Host foe-03
    * `ssh-keygen -t rsa` *name something like `id_rsa_work` to match identity file in the config file you just created*
    * `ssh-copy-id earhbu@see-gw-01`
 10. Now tunnel in
-  * generic    `ssh -N -f -L localhost:<portno>:localhost:<portno> user@host`
+  * generic    `ssh -N -f -L localhost:<localportno>:localhost:<remoteportno> user@host`
   * following this example:
-     `ssh -N -f -L localhost:5566:localhost:5566 foe-03`
-11. Access from your local browser `http://localhost:5566/` enter your password
+     `ssh -N -f -L localhost:5000:localhost:5566 foe-03`
+11. Access from your local browser `http://localhost:5000/` enter your password
 
