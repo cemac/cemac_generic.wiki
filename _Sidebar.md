@@ -17,6 +17,7 @@ CEMAC Documentation
 ##### 📚 Python:
 - [Python-Environments](Python-Environments)
 - [Python-Packages](Python-Packages)
+- [Jupyter-Notebooks-Via-SSH-Tunnelling](Jupyter-Notebooks-Via-SSH-Tunnelling)
 
 ##### 📚 Cloud:
 - [Google-API](Google-API)
