@@ -51,7 +51,7 @@ Host foe-03
      ServerAliveInterval 240
      Proxycommand ssh -qremote-access -W %h:%p
 ```
-*You need a gateway machine, remote access or see-gw-01 and the machine you are running the notebook on*
+*You need config for a gateway machine: e.g. remote access or see-gw-01 and the machine you are running the notebook on*
 9. generate key and copy keys to access to leeds systems as outlined in our [remote access]() page
    * `ssh-keygen -t rsa` *name something like `id_rsa_work` to match identity file in the config file you just created*
    * `ssh-copy-id earhbu@see-gw-01`
