@@ -254,6 +254,28 @@ For example, if you wished to connect to one of the `foe-linux` machines, you co
 
 In the X2Go session preferences, selecting the *Use Proxy server for SSH connection* option will the relevant settings, where the *Type* should be set to *SSH*, and the *Host* can be set to `remote-access.leeds.ac.uk`. The *Login* option also needs to be set, but selecting the *Same login as X2Go Server* and *Same password as on X2Go server* options should be appropriate for University system.
 
+#### Killing 'broken' X2Go sessions
+
+If for any reason, you have a X2Go session running on a remote machine which will not reconnect, it may be necessary to log in to the remote machine via SSH and kill all of your processes before starting up a fresh X2Go session.
+
+One reason why a remote X2Go session may get in to a state where it is not possible to reconnect is the session has been running for some time without any active connection, as after roughly two weeks some of the temporary files which are used by the session will 'expire'.
+
+If you know that you will not be reconnecting to a session for more than a week or so, it's best to log out of the remote machine, if possible.
+
+To kill X2Go processes running under your username on a remote machine, if you first connect to the system via SSH, you can then run the command:
+
+```
+pkill -u ${USER} -f x2go
+```
+
+This should kill the X2Go session, and any processes which are running within the session.
+
+If you wish to be a bit bore forceful, and kill all of your processes running on the remote machine, you can try:
+
+```
+pkill -u ${USER}
+```
+
 ### Connecting via web browser
 
 Once connected to the University [VPN](#vpn), it is possible to connect to the `foe-linux` systems via web browser at the address:
@@ -261,6 +283,68 @@ Once connected to the University [VPN](#vpn), it is possible to connect to the `
 * [https://www.see.leeds.ac.uk/linux/desktop/](https://www.see.leeds.ac.uk/linux/desktop/)
 
 There are further notes regarding this system available via the central IT web pages [here](https://leeds.service-now.com/it?id=kb_article&sysparm_article=KB0013852).
+
+### Connecting via VNC
+
+It is possible to connect to a graphical VNC session on any of the School Linux systems, and things usually work quite well, though the set up process is a little bit fiddly.
+
+This example would be for the username `earzzz` to connect to the remote Linux system `system-999`, connecting via the central SSH gateway `remote-access.leeds.ac.uk`, from a Windows ,achine, using the MobaXterm software.
+
+#### Set up VNC server on `system-999`
+
+To start the VNC server process connect to `system-999` via SSH, and run:
+
+```
+vncserver :35
+```
+
+If you have not used VNC before, you will be prompted to set a password for you VNC session. Pick an unimportant password.
+
+The `vncserver` command will start a VNC process running on `system-999`, which will keep running on `system-999` until the machine is shut down, or it is killed, e.g.:
+
+```
+vncserver -kill :35
+```
+
+`35` is a number from 1 -> 99, which sets the VNC server port, and as long as nobody else has a VNC process running on the same port, any should be fine.
+
+Once the VNC server process is running, you can log out of `system-999`, and should only need to restart the `vncserver` process if the server is rebooted, or if you kill the process.
+
+#### Connect to VNC from MobaXterm
+
+Create a new session in MobaXterm by clicking the *session* button, or from *Sessions* > *New session*
+
+Select *VNC*.
+
+Enter `system-999.leeds.ac.uk` in the *Remote hostname ...* box, and in the port enter `5900` + the number of the port you used in the `vncserver` command, which would be `5935` in this example.
+
+In the *Network settings* tab, tick in the *Connect through SSH gateway* box, and for the *Gateway SSH server*, set the value to `remote-access.leeds.ac.uk`.
+
+Enter your Leeds username in the *User* box.
+
+Click the *OK* button, and if all is well, that should connect you straight through to the VNC session on `system-999`.
+
+You should be able to disconnect from / reconnect to the session as you wish (unless the server is rebooted).
+
+#### Adjusting the VNC windows size and scaling
+
+In MobaXterm, there is *toggle scaling* button which may help, as well as making the window as large as possible, hiding the sidebar, etc.
+
+It is also posisble to set the geometry when starting the `vncserver` process.
+
+It may be necessary to test a few different options to find the setting which works best for your screen size.
+
+First, kill the running `vncserver` process (which will terminate all processes running in the VNC session):
+
+```
+vncserver -kill :35
+```
+
+The `vncserver` can then be restarted with a specified geometry:
+
+```
+vncserver -geometry 1200x800 :35
+```
 
 ## Windows desktop
 
