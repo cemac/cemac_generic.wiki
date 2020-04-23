@@ -37,6 +37,8 @@ If connecting to a system on campus remotely, it is worth keeping an eye on how 
 
 The thing most likely to cause issues (other than unpredictable network problems, file server problems, power cuts ...) is if all of the system memory is used up, so it is worth keeping and eye on memory usage, otherwise these systems should be able to cope with large numbers of simultaneous users.
 
+If you notice that a machine has hung up or become unresponsive, particularly it is a machine which may be used by a large number of people, if you are able to report the issue to central IT support (`itservicedesk@leeds.ac.uk`), so any problems can be resolved as quickly as possible, that would be appreciated by everyone!
+
 ## Email
 
 The University of Leeds email system is hosted by Microsoft's Office365 service. The University of Leeds IT documentation provides information for connecting from various mail clients and devices [here](https://it.leeds.ac.uk/it?id=kb_category&kb_category=69306b68db7ffbc48b6583305b9619e8&spa=1).
