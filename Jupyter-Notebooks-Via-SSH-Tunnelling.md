@@ -58,6 +58,6 @@ Host foe-03
 10. Now tunnel in
   * generic    `ssh -N -f -L localhost:<localportno>:localhost:<remoteportno> user@host`
   * following this example:
-     `ssh -N -f -L localhost:5000:localhost:5566 foe-03`
+     `ssh -N -f -L localhost:5000:localhost:5566 user@foe-03`
 11. Access from your local browser `http://localhost:5000/` enter your password
 
