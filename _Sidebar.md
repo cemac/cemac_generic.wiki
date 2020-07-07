@@ -6,7 +6,7 @@ CEMAC Documentation
 - [UNIX-tools](UNIX-tools)
 - [Gitter](Gitter)
 - [CEMAC Calendar](CEMAC-Calendar)
-
+- [File-Permissions](file-permissions)
 
 ##### 📚 Git Hub:
 - [Licensing](Licensing)
