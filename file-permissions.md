@@ -16,4 +16,6 @@ As the syntax is hard to remember Richard has this handy editor to make life eas
 ~earrr/bin/nfs4-acl-editor.el7
 ```
 
-* *the new central storage systems do in fact support rich acls*
+<hr>
+
+*the new central storage systems do in fact support rich acls*
