@@ -2,9 +2,15 @@
 
 CEMAC has a shared calendar 'CEMAC diary'
 
+### Outlook Client
+
+Tools > Public Folders > Environment --> earth and environment --> CEMAC diary
+
+Click on "Subscribe"
+
 ### on the web browser outlook:
 
-Right-click Other calendars --> add a public folder to Favourites --> Environment --> earth and environment --> CEMAC diary
+From the web interface right click the ‘Folders’ in the left hand menu and choose to add a public folder --> Environment --> earth and environment --> CEMAC diary
 
 Click the :star:  to add 
 
