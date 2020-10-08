@@ -14,11 +14,12 @@ Here the team can create pages with useful documentation or repository maintenan
 3. [Github Dev practices](https://github.com/cemac/cemac_generic/wiki/Git-Protocols)
 
 # Other Documentation #
-1. [Python Packages](https://github.com/cemac/cemac_generic/wiki/Python-Packages)
-2. [Python Environments](https://github.com/cemac/cemac_generic/wiki/Python-Environments)
-3. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
-4. [UNIX tools](https://github.com/cemac/cemac_generic/wiki/UNIX-tools)
-5. [Remote Access](https://github.com/cemac/cemac_generic/wiki/Remote-Access)
+1. [General Computing Documentation](https://github.com/cemac/cemac_generic/wiki/Computing-Documentation)
+2. [Remote Access](https://github.com/cemac/cemac_generic/wiki/Remote-Access)
+3. [Python Packages](https://github.com/cemac/cemac_generic/wiki/Python-Packages)
+4. [Python Environments](https://github.com/cemac/cemac_generic/wiki/Python-Environments)
+5. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
+6. [UNIX tools](https://github.com/cemac/cemac_generic/wiki/UNIX-tools)
 
 # CEMAC GitHub Stats
 

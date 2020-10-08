@@ -2,6 +2,7 @@ CEMAC Documentation
 -------------------
 
 ##### 📚 General CEMAC:
+- [General Computing Documentation](Computing-Documentation)
 - [Remote Access](Remote-Access)
 - [UNIX-tools](UNIX-tools)
 - [Gitter](Gitter)
