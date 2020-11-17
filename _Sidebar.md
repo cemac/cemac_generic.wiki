@@ -8,6 +8,7 @@ CEMAC Documentation
 - [Gitter](Gitter)
 - [CEMAC Calendar](CEMAC-Calendar)
 - [File-Permissions](file-permissions)
+- [Globus](Globus)
 
 ##### 📚 Git Hub:
 - [Licensing](Licensing)
