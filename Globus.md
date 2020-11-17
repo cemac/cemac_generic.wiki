@@ -22,6 +22,9 @@ and Globus Personal Connect:
  * link CEDA account
  * *wait ~ 48 hours if updating access on ceda/jasmin*
 
+
+**NB Jasmin will require you to give IP address of the machine you will connect with**
+
 # Step by step
 
 On Machine that you wish to transfer from:
@@ -47,41 +50,53 @@ tar xzf globusconnectpersonal-latest.tgz
 globus endpoint create --personal <user>_endpoint
 ```
 This will display and long string of numbers and letters for set up key and endpoint address. Set them as named variables rather than trying to remember a string
+
 ```
 ep2=<string1>
 setkey=<string2>
-``
+```
+
 Before setting up your end point first create a transfer folder that globus will be able to see and set it up: 
+
 ```
 mkdir /nobackup/<user>/globustransfer` 
 cat ~/.globusonline/lta/config-paths
 /nobackup/<user>/globustransfer/,0,1
 ```
+
 use the set up key displayed earlier or your variable 
+
 ```
 ./globusconnectpersonal-3.1.2/globusconnect -setup $setkey
 ./globusconnectpersonal-3.1.2/globusconnectpersonal -start
 ```
+
 Check its there:
 `globus endpoint search --filter-scope my-endpoints`
 your endpoint should appear and you should be able to see in that folder with globus
+
 ```
 touch /nobackup/<user>/globustransfer/test
 globus ls b96e2d7e-f01e-11e9-8a5b-0e35e66293c2
 ```
 
 Now set up the jasmin endpoint 
+
 ```
 globus endpoint search "jasmin gridftp server"
+
 ```
 name the string displayed
+
 ```
 ep1=<string3>
 globus ls $ep1
 globus endpoint activate $ep1 --myproxy -U <cedausername>
 globus ls $ep1
 ```
+
 do a test transfer
+
 ```
 globus transfer $ep2:test ep2:/dev/shm/gc/data/test
 globus task list
@@ -104,7 +119,7 @@ globus endpoint activate $ep2 --myproxy -U hburns
 
 <hr>
 
-## Got yas
+## Gotchas
 
 * To do globus transfers you need the access to all the different components and you use your CEDA credentials rather than jasmin (must be linked with jasmin account)
 * Globus transfers time out and take a while to let you know they failed so check [https://app.globus.org/activity](https://app.globus.org/activity)
