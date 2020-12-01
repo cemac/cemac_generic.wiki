@@ -98,7 +98,7 @@ globus ls $ep1
 do a test transfer
 
 ```
-globus transfer $ep2:test ep2:/dev/shm/gc/data/test
+globus transfer $ep2:test $ep1:/dev/shm/gc/data/test
 globus task list
 ./globusconnectpersonal-2.3.9/globusconnectpersonal -stop
 ```
