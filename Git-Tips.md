@@ -21,12 +21,12 @@ You can use verbose time references, quite handy for checking what you've change
 ```bash
 git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
 ```
-3. Adding to commits
+3. **Adding to commits**
 Just committed something and noticed a typo and dont want a whole new commit for that typo?
 ```bash
 git add --all; git commit --amend
 ```
-4. Safer git force push
+4. **Safer git force push**
 
 ```bash
 git push --force-with-lease 
