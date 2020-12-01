@@ -11,6 +11,7 @@ CEMAC Documentation
 - [Globus](Globus)
 
 ##### 📚 Git Hub:
+- [Git-Tips](Git-Tips)
 - [Licensing](Licensing)
 - [Sensitive-information](Sensitive-information)
 - [Git-Protocols](Git-Protocols)
