@@ -2,6 +2,7 @@
 
 ## Gotchas from the course:
 
+Course notes:
 [https://cemac.github.io/sc-git/](https://cemac.github.io/sc-git/)
 
 * On windows git bash is preferable to use over git CMD as git bash gives you access to useful bash commands
