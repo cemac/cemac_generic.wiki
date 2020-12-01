@@ -7,6 +7,8 @@
 * On windows git bash is preferable to use over git CMD as git bash gives you access to useful bash commands
 * checkout changes: make sure to stash changes if you're unsure of reverting them
 * Undoing a staging `git rm --cached <file>`
+* storing credentials if you don't want to use ssh: `git config credential.helper 'cache --timeout=300' `
+
 
 ### Extra Tips
 
