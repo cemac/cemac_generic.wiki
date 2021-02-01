@@ -1,3 +1,9 @@
+<div align="center">
+<a href="https://www.cemac.leeds.ac.uk/">
+  <img src="https://github.com/cemac/cemac_generic/blob/master/Images/cemac.png"></a>
+  <br>
+</div>
+
 # What is Bede?
 
 Bede is the N8’s Tier 2 Power and GPU-based high-performance computing (HPC) platform.
