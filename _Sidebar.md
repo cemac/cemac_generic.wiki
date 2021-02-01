@@ -25,6 +25,9 @@ CEMAC Documentation
 ##### 📚 Cloud:
 - [Google-API](Google-API)
 
+##### 📚 Computing:
+- [Using-Bede](Using-Bede)
+
 ##### 📚 Conference notes
 - [EMiT 2019](EMiT-2019)
 - [IP Workshop](Intellectual-Property-Workshop)
