@@ -31,8 +31,13 @@ The filestore layout is similar to that of the ARC system. In addition to the lo
 ## Logging in
 `ssh -l <username> bede.dur.ac.uk`
 
+## Saving project name as env variable
+Add the following line to your `.bashrc` file. 
+
+`export cemac='<your project name>'`
+
 ## Loading an interactive shell
-`srun -A <project> --job-name=”prototyping" --gres=gpu:1 --time=00:20:00 --pty bash`
+`srun -A $cemac --job-name=”prototyping" --gres=gpu:1 --time=00:20:00 --pty bash`
 
 Options and submission scripts info can be found <a href='https://bede-documentation.readthedocs.io/en/latest/usage/index.html#login'> here </a>
 
@@ -51,10 +56,10 @@ bash Miniconda3-latest-Linux-ppc64le.sh
 ```
 module load cuda/10.2.89;
 module load llvm/11.0.0;
-mkdir /nobackup/$USER ; 
+mkdir /nobackup/projects/$cemac/$USER ; 
 cd $_;
 conda create --prefix ./gpuenv python=3.7 --yes; 
-conda activate /nobackup/$USER/gpuenv;
+conda activate /nobackup/projects/$cemac/$USER/gpuenv;
 conda install ipython;
 ```
 
