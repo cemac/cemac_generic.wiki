@@ -95,6 +95,7 @@ conda install tensorflow-estimator --no-deps
 pip install gpflow — use-deprecated=legacy-resolver
 ```
 
-Useful Links:
-https://gpuhackshef.readthedocs.io/en/latest/bede/index.html
+# Useful Links:
+* https://gpuhackshef.readthedocs.io/en/latest/bede/index.html
+* https://bede-documentation.readthedocs.io/_/downloads/en/latest/pdf/
 
