@@ -16,7 +16,7 @@ For many repositories, the code is open source some key information such as a pa
 ## Requirements:
 
 * git (standard on Leeds Centos)
-* opensssl (standard on Leeds Centos)
+* openssl (standard on Leeds Centos)
 * gpg (standard on Leeds Centos)
 
 ## Installation:
@@ -43,16 +43,20 @@ make install PREFIX=$HOME/SW/bin
 **If using setting up new keys go to [Encrypting](#Encrypting)**
 
 **Exporting** cemac keys
-`gpg --export-secret-key -a "cemacgeneric" > cemac_private.key`
-`gpg --export -a "cemacgeneric" > cemac_public.key`
 
-**Importing** the public and private keys...
+```
+gpg --export-secret-key -a "cemacgeneric" > cemac_private.key
+gpg --export -a "cemacgeneric" > cemac_public.key
+```
 
-`gpg --import cemac_public.key`
+These files can then be securely copied to the target machine and then imported.
 
+**Importing** the public and private keys
 
-`gpg --allow-secret-key-import --import cemac_private.key`
-
+```
+gpg --import cemac_public.key
+gpg --allow-secret-key-import --import cemac_private.key
+```
 
 You should see something like
 
@@ -76,6 +80,13 @@ gpg:   secret keys imported: 1
 **check** `gpg --list-secret-keys` shows the cemac key safely in your gpg secring
 
 **delete** the `cemac_private.key` 
+
+
+_Note: I needed to edit the trust level for the imported key_
+```
+gpg --edit-key <key_id>
+gpg> trust
+```
 
 <hr>
 
@@ -106,9 +117,9 @@ gpg:   secret keys imported: 1
   `git-crypt add-gpg-user cemac@leeds.ac.uk`
 5. Add and commit the file. Push to git.
   * see [secret.key](https://github.com/cemac/cemac_generic/blob/master/secret.key)
-  * You can not view the file on git hub.
+  * You can not view the file on git hub or download as plain text.
 6. Cemac staff obtain the cemac-key from cemachelen
-7. Run `git-crypt unlock` to access the file when cloning. 
+7. Run `git-crypt unlock` to access the file when cloning or pulling.
 
 <hr> 
 
@@ -118,7 +129,7 @@ Once you have installed the cemac key then you can run:
 
  `git-crypt unlock` 
 
-in the repo
+after pulling from or cloning the target repo.
 
 <hr> 
 
