@@ -51,13 +51,9 @@ IMAP access to Microsoft / Office 365 accounts has now been disabled ...
 
 SMTP Server details
 
-|||
-| --- | --- |
-| **Server Name** | smtp.office365.com |
-| **Port** | 587 |
-| **Connection Security** | TLS |
-| **Authentication Method** | Username and Password |
-| **Username** | `username@leeds.ac.uk` |
+SMTP access to Microsoft / Office 365 accounts has now been disabled ...
+
+Connecting IMAP and SMTP clients to Office 365 via [davmail](https://github.com/mguessan/davmail/) is possible, and will work with two factor authentication.
 
 ## VPN
 
