@@ -114,7 +114,7 @@ globus endpoint search --filter-scope my-endpoints
 ep1=<my-endpoint>
 globus endpoint search "jasmin gridftp server"
 ep2=<jasmincd-endpoint>
-globus endpoint activate $ep2 --myproxy -U hburns
+globus endpoint activate $ep2 --myproxy -U <USERNAME>
 ```
 
 <hr>
