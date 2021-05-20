@@ -8,6 +8,8 @@
 
 ## Instructions
 
+*if anaconda not set up on remote machine see information at the bottom of this page*
+
 1. ssh to machine you want to run notebooks on (needs to have access to data etc) e.g. `ssh foe-linux.leeds.ac.uk`
 2. Once Jupyter is installed via anaconda or other choice generate password
    ```
@@ -60,4 +62,17 @@ Host foe-03
   * following this example:
      `ssh -N -f -L localhost:5000:localhost:5566 user@foe-03`
 11. Access from your local browser `http://localhost:5000/` enter your password
+
+<hr>
+
+## Installing anaconda
+
+The following commands will install on a Linux machine via the terminal. After this you can `conda install -c conda-forge notebook` and 
+
+```bash
+wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.9.2-Linux-x86_64.sh
+chmod 755 Miniconda3-py39_4.9.2-Linux-x86_64.sh
+bash Miniconda3-py39_4.9.2-Linux-x86_64.sh
+```
+
 
