@@ -48,3 +48,27 @@ docker pull hello-world
 docker container ls
 docker run hello-world
 ```
+
+## Running a linux containet
+
+You don't have to bother with `pull` command `docker run` will do this if the container isn't found locally e.g.
+
+```bash
+docker run alpine
+```
+
+we can get the container to print its os info or print hello world
+
+```bash
+docker run alpine cat /etc/os-release
+docker run alpine echo 'Hello World'
+```
+**note the speed of this compared to a VM**
+
+we can also run this **interactively**
+
+```bash
+docker run -it alpine sh
+```
+
+you can run various linux commands now and and run `exit` to stop
