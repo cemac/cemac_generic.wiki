@@ -118,3 +118,61 @@ Now we can remove images (if you've not done the steps above you may get an erro
 docker image ls
 docker image rm <image id>
 ```
+
+## [Creating your own container](https://epcced.github.io/2021-07-28_Containers_Online/05-creating-container-images/index.html)
+
+* Create [Dockerfile](/Docker_example/Dockerfile)
+
+```bash
+docker build -t <username>/docker_example Docker_example/
+```
+
+`docker` will build any `Dockerfile` it finds in the directory specified
+
+now you can run:
+
+```bash
+docker image ls
+docker run <username>/docker_example echo "Hello World"
+```
+
+### Pushing to dockerhub
+
+```bash
+docker login
+docker tag <username>docker_example <username>/docker_test_example:v1
+docker push <username>/docker_test_example:v1
+```
+### Starting points
+
+* keep simple software stack
+* use linux flavours like ubuntu or centos
+
+### mounting files
+
+```bash
+docker run -v <pathtodirhost>:/temp <username>/docker_example python3 <pathtodircontainer>/sum.py
+```
+
+`sum.py` takes input vars and sums them so you can add numbers to the end of the above script to alter the output
+
+### creating a more complex container
+
+This [Dockerfile]() will build the container with the sum function as the default fuction with some default input options
+
+This [Dockerfile]() will build the container with the sum function added to the path but you can also use other functions and commands easily
+
+```bash
+docker build -t <username>/complex_docker_example:v1 <pathtodirwithdockerfile>
+```
+
+This example `COPY` local files but you can also get files via wget or git
+
+```bash
+RUN git clone https://github.com/<username>/<repo>
+RUN wget <url>
+```
+
+# Archiving and reproducibility
+
+This is mostly explained in the course documentation [here](https://epcced.github.io/2021-07-28_Containers_Online/08-reproducibility/index.html)
