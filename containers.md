@@ -176,3 +176,96 @@ RUN wget <url>
 # Archiving and reproducibility
 
 This is mostly explained in the course documentation [here](https://epcced.github.io/2021-07-28_Containers_Online/08-reproducibility/index.html)
+
+
+<hr>
+
+# [Singularity](https://epcced.github.io/2021-07-29_Singularity_Online/)
+
+Singularity is availble on archer2 and arc4 you might need to `module load` it in
+
+
+on archer2
+
+```bash
+singularity --version
+```
+shows its working.
+
+
+No need to start daemone like with docker. I a test dir
+
+## Pull, run and inspect:
+
+```bash
+singularity pull hello-world.sif shub://vsoch/hello-world
+singularity run hello-world.sif
+singularity inspect -r hello-world.sif
+```
+
+## tidying up caches
+
+```bash
+rm hello-world.sif
+singularity pull hello-world.sif shub://vsoch/hello-world
+singularity cache list
+singularity cache list -v
+singularity cache clean
+````
+
+## Run vs exc
+
+exec allows us to run the non default command
+
+```bash
+singularity exec hello-world.sif /bin/echo Hello World!
+singularity exec hello-world.sif /bin/date
+```
+
+## interactive shell and files
+
+enter the container with the shell command
+
+```bash
+singularity shell hello-world.sif
+```
+
+running `whoami` will display your username rather than root and will show the current directory, often bind mounting to home dir - works for  your work directory as well
+
+you won't be able to access the other files on the system e.g. other users directory
+
+you can create files on the host system with in the container
+
+### adding shared directories
+
+```bash
+singularity shell -B /work/z19/shared hello-world.sif
+```
+###
+
+
+## opening docker images with singularity
+
+you can pull docker images and convert to sif files
+
+```bash
+singularity pull python-3.9.6.sif docker://python:3.9.6-slim-buster
+```
+
+# Making SIF files
+
+You need route access to create SIF files
+
+There are three different options for accessing a suitable environment to undertake the material in this part of the course:
+
+1. Run Singularity from within a Docker container - this will enable you to have the required privileges to build images
+2. Install Singularity locally on a system where you have administrative access
+3. Use Singularity on a system where it is already pre-installed and you have administrative (root) access
+
+sigularity Installation on a local machine requires lots of dependencies so this tutorial uses a docker singularity contaier and aliases it as singularity
+
+```bash
+alias singularity='docker run --privileged -v ${PWD}:/home/singularity quay.io/singularity/singularity:v3.5.3-slim'
+```
+
+*NB might need sudo in the alias on linux*
