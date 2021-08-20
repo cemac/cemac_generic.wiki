@@ -34,3 +34,26 @@ git add --all; git commit --amend
 ```bash
 git push --force-with-lease 
 ```
+
+# Large Files on git hub
+
+If you must have a file larger than 100MB on github then it is possible via git lfs. E.g. a single data file that is not being regularly edited.
+
+1. install [git lfs](https://git-lfs.github.com/)
+
+2. follow these steps
+```bash
+# initialise git lfs in repo
+cd repo
+git lfs install
+# tell lfs which large files need tracking
+git lfs track "*.mat"
+# make sure the .gitattributes file is added
+git add .gitattributes
+git add .
+git commit -am 'adding large files'
+# push the commit via git lfs
+git lfs push --all origin main
+# update github
+git push -u origin main
+```
