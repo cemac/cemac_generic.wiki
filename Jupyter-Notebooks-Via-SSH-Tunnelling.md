@@ -75,4 +75,16 @@ chmod 755 Miniconda3-py39_4.9.2-Linux-x86_64.sh
 bash Miniconda3-py39_4.9.2-Linux-x86_64.sh
 ```
 
+# Saving notebooks for sharing 
 
+Some tips for large notebooks
+
+1. Clear output before pushing to git.
+2. save as markdown `jupyter nbconvert --to markdown <file>.ipynb`
+3. save as pdf `jupyter nbconvert --to pdf <file>.ipynb`
+   * **NB** notebooks containing large amounts of markdown  mayrequire debugging to convert to pdf via converting latex first and running through an application that gives detailed logs like texmaker 
+
+
+```bash
+
+```
