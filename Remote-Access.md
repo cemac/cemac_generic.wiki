@@ -113,7 +113,7 @@ visit [https://uolvpn.leeds.ac.uk/connect](https://uolvpn.leeds.ac.uk/connect) a
 
 You'll now be on a blankish page on your browser with an access cookie stored. 
 
-**firefox**
+**[firefox](https://developer.mozilla.org/en-US/docs/Tools/Storage_Inspector/Cookies)**
 1. Press **Ctrl**+**Shift**+**C** to bring up a console 
 2. click storage tab
 3. then from the cookies dropdown select  https://uolvpn.leeds.ac.uk/connect to reveal the cookies
