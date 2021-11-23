@@ -93,15 +93,51 @@ sudo pacman -S openconnect
 
 Once the OpenConnect software is installed, a connection to the University VPN can be made from a shell. `sudo` privileges are required:
 
+**Before Nov 30th 2021**
 ```
-sudo openconnect -u username --juniper vpn.leeds.ac.uk
+sudo openconnect -u username --juniper  vpn.leeds.ac.uk
+```
+
+**After Nov 30th 2021 (works prior to this date as well)**
+```
+sudo openconnect -u username --juniper -C "DSID=<DSID cookie>" uolvpn.leeds.ac.uk/connect
 ```
 
 Replace `username` as appropriate.
 
+You will need to obtain a Authorization cookie via your browser outlined below
+
+### Obtaining a the DSID cookie
+
+visit [https://uolvpn.leeds.ac.uk/connect](https://uolvpn.leeds.ac.uk/connect) and enter your credential and Duo authorization steps.
+
+You'll now be on a blankish page on your browser with an access cookie stored. 
+
+**firefox**
+1. Press **Ctrl**+**Shift**+**C** to bring up a console 
+2. click storage tab
+3. then from the cookies dropdown select  https://uolvpn.leeds.ac.uk/connect to reveal the cookies
+4. Copy the value from the cookie named DSID
+
+
+**[Chrome](https://developer.chrome.com/docs/devtools/storage/cookies/)**
+1. Press **Ctrl**+**Shift**+**C** to bring up a console 
+2. click application
+3. expand the storage pannel
+3. then from the cookies dropdown select  https://uolvpn.leeds.ac.uk/connect to reveal the vpn cookies
+4. Copy the value field from the cookie named DSID
+
+This value should be copied and pasted to replace `<DSID cookie>` in the below command in your terminal
+
+```
+sudo openconnect -u username --juniper -C "DSID=<DSID cookie>" uolvpn.leeds.ac.uk/connect
+```
+
 There will be some informational output as the connection is made, and a prompt for the Leeds password will be presented. The connection to the University VPN should then complete, but the process will remain in the foreground until the connection is broken.
 
 To break the connection from the VPN, press **Ctrl**+**C** in the shell.
+
+more information on using openconnect can be found [here](https://www.infradead.org/openconnect/juniper.html)
 
 ## SSH
 
