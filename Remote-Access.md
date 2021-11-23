@@ -127,7 +127,7 @@ You'll now be on a blankish page on your browser with an access cookie stored.
 3. then from the cookies dropdown select  https://uolvpn.leeds.ac.uk/connect to reveal the vpn cookies
 4. Copy the value field from the cookie named DSID
 
-*Information for how to this on Edge and Safari please refer to these info pages ([Edge](https://docs.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/storage/cookies), [Safari](https://support.apple.com/en-gb/guide/safari/sfri11471/mac)) following similiar steps as above)
+*Information for how to this on Edge and Safari please refer to these info pages ([Edge](https://docs.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/storage/cookies), [Safari](https://support.apple.com/en-gb/guide/safari/sfri11471/mac)) following similiar steps as above)*
 
 This value should be copied and pasted to replace `<DSID cookie>` in the below command in your terminal
 
