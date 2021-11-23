@@ -105,7 +105,7 @@ sudo openconnect -u username --juniper -C "DSID=<DSID cookie>" uolvpn.leeds.ac.u
 
 Replace `username` as appropriate.
 
-You will need to obtain a Authorization cookie via your browser outlined below
+You will need to obtain a Authorization cookie `<DSID cookie>` via your browser outlined below:
 
 ### Obtaining a the DSID cookie
 
