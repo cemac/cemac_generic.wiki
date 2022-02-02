@@ -444,8 +444,10 @@ The [JASMIN web pages](https://help.jasmin.ac.uk/category/158-getting-started) i
 
 It is worth noting that they have three login systems which are remotely accessible via SSH:
 
-* `jasmin-login1.ceda.ac.uk`
-* `jasmin-login2.ceda.ac.uk`
+* `login1.jasmin.ac.uk`
+* `login2.jasmin.ac.uk`
+* `login3.jasmin.ac.uk`
+* `login4.jasmin.ac.uk`
 * `cems-login1.cems.rl.ac.uk`
 
 The hosts `jasmin-login1` and `cems-login1` are configured to accept connections only from academic institutions - you wouldn't be able to connect directly to these systems from a computer at home.
