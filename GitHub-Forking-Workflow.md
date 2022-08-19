@@ -91,11 +91,11 @@ git merge origin/main
 
 ## Working with branches 
 
-Making your changes in a separate branch makes it easier to keep your repository up-to-date with upstream changes. Working on a feature branch allows you to use rebase to replay your changes on top of the upstream changes: 
+Making your changes in a separate branch makes it easier to keep your repository up-to-date with upstream changes. Working on a feature branch allows you to use rebase to replay your local changes on top of the upstream changes: 
 
 ```
 git co -b my-feature-branch               <- create feature branch 
 <commit changes on feature branch> 
 git fetch upstream 
-git rebase upstream/main                  <- replay changes in feature branch on top of upstream
+git rebase upstream/main                  <- replay changes in feature branch on top of upstream/main
 ```
