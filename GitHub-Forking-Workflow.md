@@ -69,7 +69,9 @@ git push origin my-feature-branch
 ```
 ## Making a pull request 
 
-After pushing commits to your fork you will be prompted to create a pull request. Doing so will send a request to the owner of the original repository to merge your changes into the repository. 
+After pushing commits to your fork you will be prompted to create a pull request on GitHub. Doing so will send a request to the owner of the original repository to merge your changes into the repository. 
+
+Note that your pull request should merge the feature branch back into the upstream branch on which your feature branch was based. The default branch selected when you create a pull request is the main branch so make sure that you change this if your work is based on a different branch.
 
 ## Fetch upstream 
 
