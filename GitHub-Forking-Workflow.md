@@ -54,12 +54,12 @@ git remote add upstream git@github.com:orig/project_repo.git
 It's good practice to make your changes in a separate [branch](https://www.atlassian.com/git/tutorials/using-branches) of the repository:
 
 ```
-git co -b my-feature-branch       <- create feature branch 
+git checkout -b my-feature-branch       <- create feature branch 
 ```
 
 If your changes are to be made on top of an existing branch in the repository you can specify the branch on which to create your feature branch:
 ```
-git co -b my-feature-branch dev   <- create feature branch based on dev branch
+git checkout -b my-feature-branch dev   <- create feature branch based on dev branch
 ```
 
 Now you are ready to commit your changes and push to your fork:
@@ -83,7 +83,7 @@ git checkout main
 git merge upstream/main 
 ```
 
-You can also update your fork via GitHub by clicking on "Fetch upstream" then "Update branch". You'll need to follow this by pulling changes into your local copy: 
+Alternatively, you can update your fork via GitHub by clicking on "Fetch upstream" then "Update branch". If you take this approach, you'll need to follow it up by pulling the changes into your local copy: 
 
 ```
 git fetch origin 
@@ -96,7 +96,7 @@ git merge origin/main
 Making your changes in a separate branch makes it easier to keep your repository up-to-date with upstream changes. Working on a feature branch allows you to use rebase to replay your local changes on top of the upstream changes: 
 
 ```
-git co -b my-feature-branch               <- create feature branch 
+git checkout -b my-feature-branch         <- create feature branch 
 <commit changes on feature branch> 
 git fetch upstream 
 git rebase upstream/main                  <- replay changes in feature branch on top of upstream/main
