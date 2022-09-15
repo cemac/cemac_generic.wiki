@@ -101,3 +101,10 @@ git checkout -b my-feature-branch         <- create feature branch
 git fetch upstream 
 git rebase upstream/main                  <- replay changes in feature branch on top of upstream/main
 ```
+
+When you have finished working with a branch (i.e. when you have completed a pull request to merge your branch with the upstream repository) you can delete the local copy:
+
+```
+git checkout main
+git branch -d my-feature-branch
+```
