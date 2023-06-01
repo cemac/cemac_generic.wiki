@@ -40,7 +40,7 @@ conda clean -t # Will remove tarballs
 conda clean -p # Will remove packages
 conda clean -a # Will do a full clean
 ```
-5. if you have multiple environments you made need a reminder of them:
+5. if you have multiple environments you may need a reminder of them:
 `conda env list`
 6. To save space you can remove and recreate the environment at a later date
 `conda env remove --name myenv`
