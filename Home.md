@@ -21,7 +21,7 @@ Here the team can create pages with useful documentation or repository maintenan
 5. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
 6. [UNIX tools](https://github.com/cemac/cemac_generic/wiki/UNIX-tools)
 
-# CEMAC GitHub Stats
+# [CEMAC GitHub Stats](https://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/)
 
 ![Clones](https://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/Clones.png)
 ![lineviews](https://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/Views.png)
