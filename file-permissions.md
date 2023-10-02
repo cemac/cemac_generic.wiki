@@ -16,6 +16,23 @@ As the syntax is hard to remember Richard has this handy editor to make life eas
 ~earrr/bin/nfs4-acl-editor.el7
 ```
 
+### Trouble with git cloning on NFS
+
+The nfs4 ACLS usually cause the git problems.It's most usually the first acl that needs to be removed from the parent directory, e.g.:mkdir 
+
+```bash
+mkdir git_repository
+cd git_repository
+nfs4_setfacl -x 1 .
+git init
+```
+
+```bash
+setfacl -x 1 .
+git clone  ....
+```
+
+should do the trick
 <hr>
 
 *the new central storage systems do in fact support rich acls*
