@@ -8,6 +8,7 @@ CEMAC Documentation
 - [Gitter](Gitter)
 - [CEMAC Calendar](CEMAC-Calendar)
 - [File-Permissions](file-permissions)
+- [Cron-Jobs-with-keytabs](Cron-Jobs-with-keytabs)
 - [Globus](Globus)
 - [Containers](Containers)
 
