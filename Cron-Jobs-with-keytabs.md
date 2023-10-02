@@ -55,10 +55,10 @@ created on the systems which run the jobs.
 For example, if I had a cron job running on see-gw-01, which accessed
 the /nfs/earcemac storage, I could add a job:
 
-`   */15 * * * * kinit -k -t ~/.krb5/<username>.keytab earrr@DS.LEEDS.AC.UK >&
+`   */15 * * * * kinit -k -t ~/.krb5/<username>.keytab <username>@DS.LEEDS.AC.UK >&
 /dev/null && \ls /nfs/earcemac >& /dev/null`
 
-Every 15 minutes, this would initialise the credentials for my username
+Every 15 minutes, this would initialise the credentials for <username>
 from the keytab file (`kinit -k -t ~/.krb5/<username>.keytab
 <username>@DS.LEEDS.AC.UK`), and then access the earcemac file system (\ls
 /nfs/earcemac), to make sure that the authentication between see-gw-01
