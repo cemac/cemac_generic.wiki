@@ -14,19 +14,23 @@ accessible by the person who owns the credential.
 Creating a keytab file which contains the credentials of your own
 account is quite straight forward, e.g. as me:
 
-```bash
+````bash
+
 mkdir ~/.krb5
 chmod 700 ~/.krb5
 cd ~/.krb5
 ktutil
-```
-```bash
+````
+
+````bash
+
 ktutil:  
     addent -password -p <username>@DS.LEEDS.AC.UK -k 1 -e aes256-cts
     Password for <username>@DS.LEEDS.AC.UK:
     ktutil:  wkt <username>.keytab
     ktutil:  q
-```bash
+````
+
 
 This would create the keytab file within my home directory at:
 
@@ -39,7 +43,7 @@ and can be recreated in the same way.
 It is worth checking the keytab file has been created correctly (i.e.
 the password was entered correctly when creating the file), e.g.:
 
-   `kinit -k -t <username>.keytab earrr@DS.LEEDS.AC.UK`
+   `kinit -k -t <username>.keytab <username>@DS.LEEDS.AC.UK`
 
 should not return an error ('Preauthentication failed while getting
 initial credentials').
