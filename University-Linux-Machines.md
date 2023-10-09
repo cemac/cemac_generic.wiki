@@ -40,7 +40,7 @@ done
   
 ### Notes for specific software
 
-* Slack works out the box this way
+* Slack works out the box this way, but certain workspaces need a further work around to log in (see below)
 * Google chrome requires you to link a bunch of libraires that should be found in `/lib64/` or `/usr/lib64` into `~/local/src/chrome/opt/google/chrome/`
 
 *please add to this any further tips*
