@@ -5,6 +5,7 @@ CEMAC Documentation
 - [General Computing Documentation](Computing-Documentation)
 - [Remote Access](Remote-Access)
 - [UNIX-tools](UNIX-tools)
+- [University-Linux-Machines](University-Linux-Machines)
 - [Gitter](Gitter)
 - [CEMAC Calendar](CEMAC-Calendar)
 - [File-Permissions](file-permissions)
