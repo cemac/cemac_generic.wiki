@@ -50,3 +50,25 @@ done
 ## TimeErrors
 
 Plug directly into uni network to sync with time servers ( will not work on eduroam or via vpn) 
+
+## Logging in to Slack Work Spaces
+
+1. Open a terminal and leave this code running
+
+````bash
+while sleep .1; do ps aux | grep slack | grep -v grep | grep magic; done
+````
+
+2. try to log into slack, in app say log in via browser
+
+3. The following should appear in the terminal with the code running:
+````bash
+kde-open5 slack://WORKSPACE_ID/magic-login/...
+/usr/lib/slack/slack --enable-crashpad slack://workspace_id/magic-login/...
+````
+
+4. Open that link with slack rather than kde:
+
+````bash
+slack --enable-crashpad slack://WORKSPACE_ID/magic-login/...
+````
