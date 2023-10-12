@@ -50,7 +50,7 @@ done
    3. Open Files, cling on settings menu (top left)  --> Preferences --> Behaviour --> Executable Text Files --> Run Them*
    4. Now you can run your applications
 
-* *Select this option at your own peril, no downloading untrusted random files and opening them!*  
+`*` *Select this option at your own peril, no downloading untrusted random files and opening them!*  
   
 ### Notes for specific software
 
