@@ -43,6 +43,14 @@ done
 ````
 
 7. reload (`source .bashrc`) your `.bashrc` and run your application 
+
+8. In order to run this from the applications menu you need to follow the steps below:
+   1. Go to settings --> search --> cog in right bottom corner --> Other --> Add the location of your bin folder
+   2. Change the name of your sym links to end in `.sh`
+   3. Open Files, cling on settings menu (top left)  --> Preferences --> Behaviour --> Executable Text Files --> Run Them*
+   4. Now you can run your applications
+
+* *Select this option at your own peril, no downloading untrusted random files and opening them!*  
   
 ### Notes for specific software
 
