@@ -1,5 +1,11 @@
 A web page for dealing with super locked down laptops.
 
+1. [Installing software](#Installing-software)
+2. [Minimize buttons](#Minimize-buttons)
+3. [Troubleshooting](#Troubleshooting)
+
+# Installing software
+
 ## Installing .rpm software without sudo
 
 1. Download .rpm file
@@ -40,12 +46,20 @@ done
   
 ### Notes for specific software
 
-* Slack works out the box this way, but certain workspaces need a further work around to log in (see below)
+* Slack works out the box this way, but certain workspaces need a further work around to log in [see below](Troubleshooting)
 * Google chrome requires you to link a bunch of libraires that should be found in `/lib64/` or `/usr/lib64` into `~/local/src/chrome/opt/google/chrome/`
 
 *please add to this any further tips*
 
-# Troubleshoting
+# Minimize buttons
+
+RHEL - obtaining a more standard desktop environment
+
+* Search for tweaks in Activities (or gnome-tweaks in terminal)
+* Click windows and scroll down to add back in minimise and maximise buttons 
+* Extenstions tab allows you to add back in windows list, and additional menus rather than the default activities for navigation 
+
+# Troubleshooting
 
 ## TimeErrors
 
@@ -72,3 +86,4 @@ kde-open5 slack://WORKSPACE_ID/magic-login/...
 ````bash
 slack --enable-crashpad slack://WORKSPACE_ID/magic-login/...
 ````
+
