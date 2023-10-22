@@ -37,3 +37,6 @@ CEMAC Documentation
 - [EMiT 2019](EMiT-2019)
 - [IP Workshop](Intellectual-Property-Workshop)
 - [OpenMP](OpenMP)
+
+##### 📚 Performance Profiling:
+- [Scalasca/Score-P]()
