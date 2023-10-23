@@ -69,14 +69,7 @@ Filtering options are set in a text file, and can specify routines to include an
 ``` scorep.filt
 SCOREP_REGION_NAMES_BEGIN
 EXCLUDE
-    plm*
-    dplm*
-    *_init*
-    var_coll_dph$variables*
-    pmm*
-    dpmm*
-    pmm1*
-    dpmm1*
+    *_init
     *set*
 SCOREP_REGION_NAMES_END
 ```
