@@ -69,7 +69,7 @@ Filtering options are set in a text file, and can specify routines to include an
 ``` scorep.filt
 SCOREP_REGION_NAMES_BEGIN
 EXCLUDE
-    *_init
+    *_init*
     *set*
 SCOREP_REGION_NAMES_END
 ```
