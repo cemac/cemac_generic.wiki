@@ -20,6 +20,7 @@ Here the team can create pages with useful documentation or repository maintenan
 4. [Python Environments](https://github.com/cemac/cemac_generic/wiki/Python-Environments)
 5. [Google API](https://github.com/cemac/cemac_generic/wiki/Google-API)
 6. [UNIX tools](https://github.com/cemac/cemac_generic/wiki/UNIX-tools)
+7. [Performance Profiling]()
 
 # [CEMAC GitHub Stats](https://homepages.see.leeds.ac.uk/~earhbu/SHARE/CEMAC/Gitstats/)
 
