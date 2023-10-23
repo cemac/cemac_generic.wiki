@@ -42,7 +42,7 @@ Good practice to specify an experiment directory for `scorep` output, e.g. `expo
 
 ## View Summary Report
 
-To create and view a summary analysis report, use the `cube` GUI:
+To create and view a summary analysis report, use the CUBE4 GUI:
 `cube scorep_sum/profile.cubex`
 
 Alternatively, to get a hierarchy of metrics, use `scalasca examine`, which can be accessed using the alias `square`. In this case, use the experiment *directory* rather than the cubex file as the argument:
@@ -73,6 +73,19 @@ EXCLUDE
     *set*
 SCOREP_REGION_NAMES_END
 ```
+
+To report on only specific routines:
+```
+SCOREP_REGION_NAMES_BEGIN
+	EXCLUDE
+		*
+	INCLUDE
+		target1*
+		target2*
+SCOREP_REGION_NAMES_END
+```
+
+Using wildcards in this way accounts for compilers' adding an underscore, for example.
 
 The effect of this filter set can be previewed using `scorep score -f scorep.filt <experiment_directory>/profile.cubex`, where `scorep.filt` is the file containing the filter specs. It predicts the resources required for the tracing experiment.
 
@@ -122,3 +135,65 @@ end subroutine foo
 
 # Scalasca Automated Trace Analysis
 
+## Preview Trace Analysis
+
+Scalasca's `scan -n` command can be used to verify correct setup of the experiment and suggest some configuration.
+
+`scan -n -v <executable>` verifies required `scorep` instrumentation is present. `-v` = verbose.
+
+Can use in conjunction with `srun` command and its options (`scan` and its options come first), along with environment variables.
+Also checks that the experiment requested doesn't already exist.
+
+## Scalasca summary profile measurement
+
+Set up job submission script with:
+```bash
+# Scalasca now needs to be loaded as part of job submission script, as scan is called as prefix to srun.
+module -q load other-software/1.0
+module load scalasca/2.6.1-cray
+
+# Scalasca/Score-P measurement configuration
+#export SCOREP_EXPERIMENT_DIRECTORY=scorep_pretrace_sum  # Scalasca can set automatically if not specified
+export SCOREP_FILTERING_FILE=../config/scorep.filt  # Best to filter, to avoid excessive overhead
+export SCOREP_METRIC_PAPI=PAPI_TOT_INS,PAPI_TOT_CYC,PAPI_FP_OPS  # If required
+#export SCOREP_TOTAL_MEMORY=100M  # Not needed for summary
+#export SCOREP_ENABLE_TRACING=true  # False or commented out for summary
+export SCAN_ANALYZE_OPTS="--time-correct --verbose"
+
+# Launch application
+scan  srun  <path to executable>
+```
+
+The `--time-correct` option accounts for any differences in clocks between compute nodes being used for the job. It is advised to use it routinely to ensure timestamps are synchronised - a necessary part of Scalasca's analyses.
+
+`scorep.log` records output to `stdout` & `stderr`.
+
+## Summary results
+
+Examine results using `square`: in the `general` tab at the right of the screen, can bring up `advisor`, to look at efficiencies.
+
+Use either `scorep score` or `square -s` to check the configuration needed for the trace experiment.
+
+## Trace measurement
+
+Edit/create job script to enable tracing & adjust memory requirement. Skip hardware performance counters unless absolutely necessary, as they can add a large overhead.
+
+```bash
+#export SCOREP_EXPERIMENT_DIRECTORY=scorep_trace
+export SCOREP_FILTERING_FILE=../config/scorep.filt
+#export SCOREP_METRIC_PAPI=PAPI_TOT_INS,PAPI_TOT_CYC,PAPI_FP_OPS
+export SCOREP_TOTAL_MEMORY=100M
+export SCOREP_ENABLE_TRACING=true
+export SCAN_ANALYZE_OPTS="--time-correct --verbose"
+```
+
+Submit job.
+
+The Slurm output file will now show the Scalasca analysis (`scout`) at the end.
+
+`traces` subdirectory contains traces as two files for each thread.
+
+Now also get a `scout.cubex` file.
+
+## Trace results
+Use `square <experiment directory>` to examine breakdown of results.
