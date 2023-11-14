@@ -31,7 +31,7 @@ If there is work which you are able to complete without connecting in to the Uni
 
 If working remotely, it is important to make sure anything you do is backed up regularly, for example if you are synchronising your work using `git` via a service such as GitHub or GitLab (there is a version of the Software Carpentry Git notes available [here](https://cemac.github.io/sc-git/), if they may be of interest), or synchronising your files with the OneDrive service provided via the University's subscription to Office365.
 
-There are some notes provided by central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files, notes [here](https://rclone.org/onedrive/).
+There are some notes provided by central IT regarding OneDrive available [here](https://it.leeds.ac.uk/it?id=kb_article&sysparm_article=KB0012306). If using a Linux system, you can use the `rclone` software to connect to OneDrive files. [Instructions on how to configure](https://rclone.org/onedrive/). Note that, if you are setting up access on a remote machine, select "no" when it prompts about auto-config, so you can get the authorisation code on your local machine and copy it across. Then, to mount OneDrive, [follow these instructions](https://gist.github.com/plembo/c07187fb63c1369b7320a6985113241a).
 
 If connecting to a system on campus remotely, it is worth keeping an eye on how much resources your processes are consuming on busy machines (e.g. `see-gw-01`, `foe-linux`), for example using the `top` command.
 
